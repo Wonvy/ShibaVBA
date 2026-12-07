@@ -3,7 +3,9 @@
   "locale": "zh-CN",
   "name": "ShibaPPT 官方脚本库 (ShibaVBA)",
   "repo": "Wonvy/ShibaVBA",
-  "updatedAt": "2026-12-07T06:12:24Z",
+  "updatedAt": "2026-12-07T06:20:20Z",
+  "bundleUrl": "https://dl.shibappt.com/vba/zh-CN/bundle.zip",
+  "bundleSha256": "aeb3d0bf928cff7cac442869202669782f9296afc068888f8708386cdc0815a6",
   "items": [
     {
       "id": "align-middle-vertical",
@@ -17,7 +19,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/垂直居中.vba",
       "remotePath": "zh-CN/01_对齐与分布/垂直居中.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%9E%82%E7%9B%B4%E5%B1%85%E4%B8%AD.vba",
+      "downloadUrl": "",
       "sha256": "04daf76cbe00abd4d1986c0cd02eec7eecc3dc648f5c4c44e113bc7e3c92e2f6",
       "size": 18749
     },
@@ -33,7 +35,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/垂直贴边.vba",
       "remotePath": "zh-CN/01_对齐与分布/垂直贴边.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%9E%82%E7%9B%B4%E8%B4%B4%E8%BE%B9.vba",
+      "downloadUrl": "",
       "sha256": "bae2966148e639d1120248c2e4938f0ba3c0491806dbd3037785e69fee12f1f2",
       "size": 2931
     },
@@ -49,7 +51,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/底对齐.vba",
       "remotePath": "zh-CN/01_对齐与分布/底对齐.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%BA%95%E5%AF%B9%E9%BD%90.vba",
+      "downloadUrl": "",
       "sha256": "dedf9d95ffbecbf175e923bdbf37f0e108971099f68eaa7f1bfbd56c84d20437",
       "size": 19210
     },
@@ -65,7 +67,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/顶对齐.vba",
       "remotePath": "zh-CN/01_对齐与分布/顶对齐.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E9%A1%B6%E5%AF%B9%E9%BD%90.vba",
+      "downloadUrl": "",
       "sha256": "86c23d185ea3ffb3698357178bfca87052c92c88b811ca0ee337751a3df4551a",
       "size": 19238
     },
@@ -81,7 +83,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/水平居中.vba",
       "remotePath": "zh-CN/01_对齐与分布/水平居中.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E6%B0%B4%E5%B9%B3%E5%B1%85%E4%B8%AD.vba",
+      "downloadUrl": "",
       "sha256": "a374538169d651ac5e028dbb3c8f571e2e4572b69e11c4bfc2ee66b427e021ea",
       "size": 18710
     },
@@ -97,7 +99,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/水平贴边.vba",
       "remotePath": "zh-CN/01_对齐与分布/水平贴边.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E6%B0%B4%E5%B9%B3%E8%B4%B4%E8%BE%B9.vba",
+      "downloadUrl": "",
       "sha256": "92b7c9f0a0620501d84e24f5f412477f0dd8e6cde39f49e3a9aa9e722f744578",
       "size": 2797
     },
@@ -113,7 +115,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/向上延伸.vba",
       "remotePath": "zh-CN/01_对齐与分布/向上延伸.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%90%91%E4%B8%8A%E5%BB%B6%E4%BC%B8.vba",
+      "downloadUrl": "",
       "sha256": "d1978417e9ef5fed92ef291e27b99987f54154db0c5c56dfbcdeea387254af35",
       "size": 1914
     },
@@ -129,7 +131,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/向下延伸.vba",
       "remotePath": "zh-CN/01_对齐与分布/向下延伸.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%90%91%E4%B8%8B%E5%BB%B6%E4%BC%B8.vba",
+      "downloadUrl": "",
       "sha256": "ebdb98b814f980fda1b29ae019bb165bef63747753e15e15d0268c79866739ca",
       "size": 2058
     },
@@ -145,7 +147,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/向右延伸.vba",
       "remotePath": "zh-CN/01_对齐与分布/向右延伸.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%90%91%E5%8F%B3%E5%BB%B6%E4%BC%B8.vba",
+      "downloadUrl": "",
       "sha256": "eb334174a72e711be090a43fa5839643db27f43aced47d045a63826220a319d0",
       "size": 2109
     },
@@ -161,7 +163,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/向左延伸.vba",
       "remotePath": "zh-CN/01_对齐与分布/向左延伸.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%90%91%E5%B7%A6%E5%BB%B6%E4%BC%B8.vba",
+      "downloadUrl": "",
       "sha256": "f867b3dcc24e60024be8a3f6ba2bd3fd51adc293952f832a43c45b3e210cd452",
       "size": 2207
     },
@@ -177,7 +179,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/页面居中.vba",
       "remotePath": "zh-CN/01_对齐与分布/页面居中.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E9%A1%B5%E9%9D%A2%E5%B1%85%E4%B8%AD.vba",
+      "downloadUrl": "",
       "sha256": "98c313648de20e27754383ce797e67595c770618ae7c08d93bd420965db11f0a",
       "size": 7156
     },
@@ -193,7 +195,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/右对齐.vba",
       "remotePath": "zh-CN/01_对齐与分布/右对齐.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%8F%B3%E5%AF%B9%E9%BD%90.vba",
+      "downloadUrl": "",
       "sha256": "77184bc7c11ba4a36a299a43236fc45094f23d81752e6782ab0fd109bd91aa8b",
       "size": 19310
     },
@@ -209,7 +211,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/增强垂直分布.vba",
       "remotePath": "zh-CN/01_对齐与分布/增强垂直分布.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%A2%9E%E5%BC%BA%E5%9E%82%E7%9B%B4%E5%88%86%E5%B8%83.vba",
+      "downloadUrl": "",
       "sha256": "7a194a30aaba4745ba665640fd59939c4869500c1f7cbd8cf42d3443bdb8cb54",
       "size": 4508
     },
@@ -225,7 +227,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/增强水平分布.vba",
       "remotePath": "zh-CN/01_对齐与分布/增强水平分布.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%A2%9E%E5%BC%BA%E6%B0%B4%E5%B9%B3%E5%88%86%E5%B8%83.vba",
+      "downloadUrl": "",
       "sha256": "cb199125ce81814576a0332a20f1d913e68fd827ceba48fed8939cc26194ddb8",
       "size": 4666
     },
@@ -241,7 +243,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/智能垂直分布.vba",
       "remotePath": "zh-CN/01_对齐与分布/智能垂直分布.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E6%99%BA%E8%83%BD%E5%9E%82%E7%9B%B4%E5%88%86%E5%B8%83.vba",
+      "downloadUrl": "",
       "sha256": "6df6ed27b392c829fedfa48162a2e3dd8a2a1aed9cd54b01af6b3dfaa3b73d2f",
       "size": 18752
     },
@@ -257,7 +259,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/智能水平分布.vba",
       "remotePath": "zh-CN/01_对齐与分布/智能水平分布.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E6%99%BA%E8%83%BD%E6%B0%B4%E5%B9%B3%E5%88%86%E5%B8%83.vba",
+      "downloadUrl": "",
       "sha256": "1c8884d84ec780fcb6c72e46669d41c29e8614b704a53525f6a50bb59268cdf0",
       "size": 18821
     },
@@ -273,7 +275,7 @@
       "version": "1.0.0",
       "relativePath": "01_对齐与分布/左对齐.vba",
       "remotePath": "zh-CN/01_对齐与分布/左对齐.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/01_%E5%AF%B9%E9%BD%90%E4%B8%8E%E5%88%86%E5%B8%83/%E5%B7%A6%E5%AF%B9%E9%BD%90.vba",
+      "downloadUrl": "",
       "sha256": "b64810fa209f810d67fccf4b9306bbae5211b099a7adb49cd6027c18ce6e7f0b",
       "size": 19317
     },
@@ -289,7 +291,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/反选_连选.vba",
       "remotePath": "zh-CN/02_选择与图层/反选_连选.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E5%8F%8D%E9%80%89_%E8%BF%9E%E9%80%89.vba",
+      "downloadUrl": "",
       "sha256": "fefb38cee6119391702458a01b5f067a81a9a2737340b80573d55e43158cc668",
       "size": 2899
     },
@@ -305,7 +307,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/连选.vba",
       "remotePath": "zh-CN/02_选择与图层/连选.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E8%BF%9E%E9%80%89.vba",
+      "downloadUrl": "",
       "sha256": "1c869e71c493593c40c17110b56ead01b04566bc094a099a0481160ada990ff2",
       "size": 3079
     },
@@ -321,7 +323,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/批量修改所有版式图层名称.vba",
       "remotePath": "zh-CN/02_选择与图层/批量修改所有版式图层名称.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E6%89%B9%E9%87%8F%E4%BF%AE%E6%94%B9%E6%89%80%E6%9C%89%E7%89%88%E5%BC%8F%E5%9B%BE%E5%B1%82%E5%90%8D%E7%A7%B0.vba",
+      "downloadUrl": "",
       "sha256": "02be2aeaf55dd26b57fd838bc8a83e963c91cb3ffffb6339f5fec60d03c30a4e",
       "size": 2978
     },
@@ -337,7 +339,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/批量修改图层名称支持组合内.vba",
       "remotePath": "zh-CN/02_选择与图层/批量修改图层名称支持组合内.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E6%89%B9%E9%87%8F%E4%BF%AE%E6%94%B9%E5%9B%BE%E5%B1%82%E5%90%8D%E7%A7%B0%E6%94%AF%E6%8C%81%E7%BB%84%E5%90%88%E5%86%85.vba",
+      "downloadUrl": "",
       "sha256": "fd7161e2d7dcffc14dc012d31f15e864a86ec0f40a81e4ef36521a5a345d1da0",
       "size": 3647
     },
@@ -353,7 +355,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/取消组合保留样式.vba",
       "remotePath": "zh-CN/02_选择与图层/取消组合保留样式.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E5%8F%96%E6%B6%88%E7%BB%84%E5%90%88%E4%BF%9D%E7%95%99%E6%A0%B7%E5%BC%8F.vba",
+      "downloadUrl": "",
       "sha256": "9200d6044da8e47d60f70d32c367f5e4c7fe57f2d7c64bf0e82ccc8007964695",
       "size": 6850
     },
@@ -369,7 +371,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/全屏裁剪.vba",
       "remotePath": "zh-CN/02_选择与图层/全屏裁剪.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E5%85%A8%E5%B1%8F%E8%A3%81%E5%89%AA.vba",
+      "downloadUrl": "",
       "sha256": "0b01d596acd09ec2e680c465a4216e2a9827a08b3094344fbde38cd525d8b921",
       "size": 5214
     },
@@ -385,7 +387,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/所有图层改成英文.vba",
       "remotePath": "zh-CN/02_选择与图层/所有图层改成英文.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E6%89%80%E6%9C%89%E5%9B%BE%E5%B1%82%E6%94%B9%E6%88%90%E8%8B%B1%E6%96%87.vba",
+      "downloadUrl": "",
       "sha256": "02eb9c00348f685cf369b0ee3a3a8393b76699002091105baad4bd2472b5087b",
       "size": 5303
     },
@@ -401,7 +403,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/添加图层名称.vba",
       "remotePath": "zh-CN/02_选择与图层/添加图层名称.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E6%B7%BB%E5%8A%A0%E5%9B%BE%E5%B1%82%E5%90%8D%E7%A7%B0.vba",
+      "downloadUrl": "",
       "sha256": "28a75cbdd3da0b242b9afe4d94db9e9848d21a71f0c2620d1e61ca011e7fd582",
       "size": 1254
     },
@@ -417,7 +419,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/填充画面.vba",
       "remotePath": "zh-CN/02_选择与图层/填充画面.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E5%A1%AB%E5%85%85%E7%94%BB%E9%9D%A2.vba",
+      "downloadUrl": "",
       "sha256": "cd5e54bd30f44f8341d0c20125e2b0fd452303c33207e2036385a2b62c2289c2",
       "size": 5957
     },
@@ -433,7 +435,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/唯一ID图层名称.vba",
       "remotePath": "zh-CN/02_选择与图层/唯一ID图层名称.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E5%94%AF%E4%B8%80ID%E5%9B%BE%E5%B1%82%E5%90%8D%E7%A7%B0.vba",
+      "downloadUrl": "",
       "sha256": "ddcd8db905c7fada500f3fdca3cf282fd427c0ebdacbd478dbceaeee52b1ff37",
       "size": 3099
     },
@@ -449,7 +451,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/修边.vba",
       "remotePath": "zh-CN/02_选择与图层/修边.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E4%BF%AE%E8%BE%B9.vba",
+      "downloadUrl": "",
       "sha256": "6efc54bafc00ea20dfef2317fc0ba2700c92b7ac62898bcdb8631834a533b51d",
       "size": 7686
     },
@@ -465,7 +467,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择所有文字.vba",
       "remotePath": "zh-CN/02_选择与图层/选择所有文字.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E6%89%80%E6%9C%89%E6%96%87%E5%AD%97.vba",
+      "downloadUrl": "",
       "sha256": "094dbd123e12061f8aa8f47e2d5104066b2f4fe7f408ca15985f118ae2de437e",
       "size": 2383
     },
@@ -481,7 +483,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择所有线条.vba",
       "remotePath": "zh-CN/02_选择与图层/选择所有线条.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E6%89%80%E6%9C%89%E7%BA%BF%E6%9D%A1.vba",
+      "downloadUrl": "",
       "sha256": "77bceaf2f67bdfeece90a31851c1d1075947f3a67edafe7d0bf0613db644245c",
       "size": 1867
     },
@@ -497,7 +499,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择所有组合.vba",
       "remotePath": "zh-CN/02_选择与图层/选择所有组合.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E6%89%80%E6%9C%89%E7%BB%84%E5%90%88.vba",
+      "downloadUrl": "",
       "sha256": "f161d7a7fff98d3daeb5d24ac204b88092343f6f837575b181b3f43d345c9b62",
       "size": 2188
     },
@@ -513,7 +515,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择相同高度.vba",
       "remotePath": "zh-CN/02_选择与图层/选择相同高度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E7%9B%B8%E5%90%8C%E9%AB%98%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "26f11031d73ba1ca76169375e44b9b47b1a629d71782511dcd2515110a553a25",
       "size": 3188
     },
@@ -529,7 +531,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择相同宽度.vba",
       "remotePath": "zh-CN/02_选择与图层/选择相同宽度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E7%9B%B8%E5%90%8C%E5%AE%BD%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "54c65a6215be1293c173cfb1da00978f1f8a09b1228be34e6066f1829cf7bd07",
       "size": 3196
     },
@@ -545,7 +547,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择相同类型.vba",
       "remotePath": "zh-CN/02_选择与图层/选择相同类型.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E7%9B%B8%E5%90%8C%E7%B1%BB%E5%9E%8B.vba",
+      "downloadUrl": "",
       "sha256": "7953260d204cd42f34efb6bda9a6f32183a1c69d0e0c5125a01307ee89d3fb13",
       "size": 3217
     },
@@ -561,7 +563,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择相同线宽.vba",
       "remotePath": "zh-CN/02_选择与图层/选择相同线宽.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E7%9B%B8%E5%90%8C%E7%BA%BF%E5%AE%BD.vba",
+      "downloadUrl": "",
       "sha256": "7bae4685a5fc9f0490133bf7fbefcd40629b7d0adee8b122eeb89b014728fbb5",
       "size": 2770
     },
@@ -577,7 +579,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择相同颜色.vba",
       "remotePath": "zh-CN/02_选择与图层/选择相同颜色.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E7%9B%B8%E5%90%8C%E9%A2%9C%E8%89%B2.vba",
+      "downloadUrl": "",
       "sha256": "50beec8e717f28bc560e13a8b90364a7349d2d8a41badee26a341b9a99051732",
       "size": 3062
     },
@@ -593,7 +595,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/选择相同字体字号.vba",
       "remotePath": "zh-CN/02_选择与图层/选择相同字体字号.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%80%89%E6%8B%A9%E7%9B%B8%E5%90%8C%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7.vba",
+      "downloadUrl": "",
       "sha256": "ccdc203f4f44e1414cd50fed9f329ec132345d2bacd5a13ba654f5f457b2dba2",
       "size": 2838
     },
@@ -609,7 +611,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/移至参考图层上层.vba",
       "remotePath": "zh-CN/02_选择与图层/移至参考图层上层.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E7%A7%BB%E8%87%B3%E5%8F%82%E8%80%83%E5%9B%BE%E5%B1%82%E4%B8%8A%E5%B1%82.vba",
+      "downloadUrl": "",
       "sha256": "ff013d34ab939ecb25caf6494edf1673fe267553fa329b3a36c0c96d20ca8f5e",
       "size": 8531
     },
@@ -625,7 +627,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/移至参考图层下层.vba",
       "remotePath": "zh-CN/02_选择与图层/移至参考图层下层.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E7%A7%BB%E8%87%B3%E5%8F%82%E8%80%83%E5%9B%BE%E5%B1%82%E4%B8%8B%E5%B1%82.vba",
+      "downloadUrl": "",
       "sha256": "581084e90aeed691ce44fbe771e939557a7e57b19dbc7ab5231768a86bc6d517",
       "size": 8591
     },
@@ -641,7 +643,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/原位复制.vba",
       "remotePath": "zh-CN/02_选择与图层/原位复制.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E5%8E%9F%E4%BD%8D%E5%A4%8D%E5%88%B6.vba",
+      "downloadUrl": "",
       "sha256": "f0556b8f225fd8607ba60ae3f0db114984d30fecbb1b1f56cb127a41f04e5f95",
       "size": 6496
     },
@@ -657,7 +659,7 @@
       "version": "1.0.0",
       "relativePath": "02_选择与图层/遮罩.vba",
       "remotePath": "zh-CN/02_选择与图层/遮罩.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/02_%E9%80%89%E6%8B%A9%E4%B8%8E%E5%9B%BE%E5%B1%82/%E9%81%AE%E7%BD%A9.vba",
+      "downloadUrl": "",
       "sha256": "32dcc0f9bf5a8a16d690f259172e9aa8f47f440894e69b1698cd3ef90781f48e",
       "size": 10458
     },
@@ -673,7 +675,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/动画组合添加形状.vba",
       "remotePath": "zh-CN/03_组合与布尔/动画组合添加形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E5%8A%A8%E7%94%BB%E7%BB%84%E5%90%88%E6%B7%BB%E5%8A%A0%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "d017f3e1b50f4c54a2ce35126922a31668a290a099ee286b0e656c06cccb0d97",
       "size": 3662
     },
@@ -689,7 +691,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/解散选定组合.vba",
       "remotePath": "zh-CN/03_组合与布尔/解散选定组合.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E8%A7%A3%E6%95%A3%E9%80%89%E5%AE%9A%E7%BB%84%E5%90%88.vba",
+      "downloadUrl": "",
       "sha256": "43bfe692795b2d812751b756c88b883b8093ea73a3abc1d5e43630f7853bfb67",
       "size": 2598
     },
@@ -705,7 +707,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/解散页面组合.vba",
       "remotePath": "zh-CN/03_组合与布尔/解散页面组合.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E8%A7%A3%E6%95%A3%E9%A1%B5%E9%9D%A2%E7%BB%84%E5%90%88.vba",
+      "downloadUrl": "",
       "sha256": "5d4a0b2a7ebd0b55a9440d88ffc2cd9732afc982456115da08639863c61af405",
       "size": 2176
     },
@@ -721,7 +723,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/批量拆分形状.vba",
       "remotePath": "zh-CN/03_组合与布尔/批量拆分形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E6%89%B9%E9%87%8F%E6%8B%86%E5%88%86%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "4b31bed07d24707e104c70cf9263524f2c449a3ed4d400f8a61a8ff296c72f19",
       "size": 5068
     },
@@ -737,7 +739,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/批量减除形状.vba",
       "remotePath": "zh-CN/03_组合与布尔/批量减除形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E6%89%B9%E9%87%8F%E5%87%8F%E9%99%A4%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "a292efc5580eaf5847e53d586ab4e111dc95c3eba3dfac804bcd337eb8bcd264",
       "size": 5877
     },
@@ -753,7 +755,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/批量结合形状.vba",
       "remotePath": "zh-CN/03_组合与布尔/批量结合形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E6%89%B9%E9%87%8F%E7%BB%93%E5%90%88%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "a89d13715fdf354117b5b8faaf6cc12d89f9ba73e92b48a87d3793c5debc4dac",
       "size": 4623
     },
@@ -769,7 +771,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/批量相交形状.vba",
       "remotePath": "zh-CN/03_组合与布尔/批量相交形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E6%89%B9%E9%87%8F%E7%9B%B8%E4%BA%A4%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "9e7a09c02dafd0e7889cbf1948446360505da09e14258dd74e488d53de705e9d",
       "size": 6999
     },
@@ -785,7 +787,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/批量组合形状.vba",
       "remotePath": "zh-CN/03_组合与布尔/批量组合形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E6%89%B9%E9%87%8F%E7%BB%84%E5%90%88%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "882436ac6b2f1f61f2bb965bc7f416bb7868918b926bf417d2bc0875ac0f7629",
       "size": 5941
     },
@@ -801,7 +803,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/亲密性组合.vba",
       "remotePath": "zh-CN/03_组合与布尔/亲密性组合.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E4%BA%B2%E5%AF%86%E6%80%A7%E7%BB%84%E5%90%88.vba",
+      "downloadUrl": "",
       "sha256": "f53f9a5a5f2c73ad03bf3ee38cab5743a4ee4b42c089384ab65033071bc20a0e",
       "size": 6831
     },
@@ -817,7 +819,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/取消动画组合.vba",
       "remotePath": "zh-CN/03_组合与布尔/取消动画组合.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E5%8F%96%E6%B6%88%E5%8A%A8%E7%94%BB%E7%BB%84%E5%90%88.vba",
+      "downloadUrl": "",
       "sha256": "aa2dfb3eac034c520992461a45c15f11e1cdabe3d7c5db9a5202d3cddc42e341",
       "size": 2166
     },
@@ -833,7 +835,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/取消所选幻灯片的所有组合.vba",
       "remotePath": "zh-CN/03_组合与布尔/取消所选幻灯片的所有组合.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E5%8F%96%E6%B6%88%E6%89%80%E9%80%89%E5%B9%BB%E7%81%AF%E7%89%87%E7%9A%84%E6%89%80%E6%9C%89%E7%BB%84%E5%90%88.vba",
+      "downloadUrl": "",
       "sha256": "e246de8955e5762fc9741587b6d11e76ed3bdbc7ea329dfcb66478bb9eccfd67",
       "size": 1202
     },
@@ -849,7 +851,7 @@
       "version": "1.0.0",
       "relativePath": "03_组合与布尔/圆心组合.vba",
       "remotePath": "zh-CN/03_组合与布尔/圆心组合.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/03_%E7%BB%84%E5%90%88%E4%B8%8E%E5%B8%83%E5%B0%94/%E5%9C%86%E5%BF%83%E7%BB%84%E5%90%88.vba",
+      "downloadUrl": "",
       "sha256": "20df221909695e8239b77ef214e247663103477d19d1fdb35d125990edfbf0e8",
       "size": 5710
     },
@@ -865,7 +867,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/3D分层.vba",
       "remotePath": "zh-CN/04_形状与顶点/3D分层.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/3D%E5%88%86%E5%B1%82.vba",
+      "downloadUrl": "",
       "sha256": "c20524b9c9c56243070f82c64bfcc929b16e63344568878f417f99aae432c574",
       "size": 5780
     },
@@ -881,7 +883,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/表格转形状.vba",
       "remotePath": "zh-CN/04_形状与顶点/表格转形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E8%A1%A8%E6%A0%BC%E8%BD%AC%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "2dcaef0d225b35182b63f7d0b1aad2141d651e5d836ed52d6d997b378badc2e1",
       "size": 8750
     },
@@ -897,7 +899,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/尺寸递进.vba",
       "remotePath": "zh-CN/04_形状与顶点/尺寸递进.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E5%B0%BA%E5%AF%B8%E9%80%92%E8%BF%9B.vba",
+      "downloadUrl": "",
       "sha256": "19dada633bd73ab2bb5e872022b495d46ff378fbe19f645c077ed4bb794da070",
       "size": 5250
     },
@@ -913,7 +915,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/顶点立正.vba",
       "remotePath": "zh-CN/04_形状与顶点/顶点立正.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E9%A1%B6%E7%82%B9%E7%AB%8B%E6%AD%A3.vba",
+      "downloadUrl": "",
       "sha256": "9380ce8a4fba944e553f95dbe0889614e45dfdb06aa101548c5fd0f959ad200e",
       "size": 3469
     },
@@ -929,7 +931,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/分离形状文本.vba",
       "remotePath": "zh-CN/04_形状与顶点/分离形状文本.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E5%88%86%E7%A6%BB%E5%BD%A2%E7%8A%B6%E6%96%87%E6%9C%AC.vba",
+      "downloadUrl": "",
       "sha256": "73623460c496cca90eead482781493bb19b2663e1ca978ba737cdad69a0642d1",
       "size": 2417
     },
@@ -945,7 +947,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/连线.vba",
       "remotePath": "zh-CN/04_形状与顶点/连线.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E8%BF%9E%E7%BA%BF.vba",
+      "downloadUrl": "",
       "sha256": "7959472918076c34ff89906141987c6d4bf9c71f8290fa2966a85c8f8150650f",
       "size": 2526
     },
@@ -961,7 +963,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/毛玻璃效果.vba",
       "remotePath": "zh-CN/04_形状与顶点/毛玻璃效果.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E6%AF%9B%E7%8E%BB%E7%92%83%E6%95%88%E6%9E%9C.vba",
+      "downloadUrl": "",
       "sha256": "62f7e9d5eadcaa4a1450b2dedbdf775383ac88f2d7b02519ec596699c8003895",
       "size": 11310
     },
@@ -977,7 +979,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/曲线转直.vba",
       "remotePath": "zh-CN/04_形状与顶点/曲线转直.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E6%9B%B2%E7%BA%BF%E8%BD%AC%E7%9B%B4.vba",
+      "downloadUrl": "",
       "sha256": "bb025655acfc6329b08e6743cfe1d35c49f299da8689bac4cca4abf95a51f84b",
       "size": 2725
     },
@@ -993,7 +995,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/三维镜像.vba",
       "remotePath": "zh-CN/04_形状与顶点/三维镜像.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E4%B8%89%E7%BB%B4%E9%95%9C%E5%83%8F.vba",
+      "downloadUrl": "",
       "sha256": "dd03259a1b0fee4786b52bd768dd2b87c95b9518a7c254964d1e2e98d7024afa",
       "size": 4184
     },
@@ -1009,7 +1011,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/水平翻转.vba",
       "remotePath": "zh-CN/04_形状与顶点/水平翻转.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E6%B0%B4%E5%B9%B3%E7%BF%BB%E8%BD%AC.vba",
+      "downloadUrl": "",
       "sha256": "f7b34b954468d24e847e2bf966702b47526dbc138332dc5a48d5a7afc460ad1b",
       "size": 3595
     },
@@ -1025,7 +1027,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/同步顶点.vba",
       "remotePath": "zh-CN/04_形状与顶点/同步顶点.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E5%90%8C%E6%AD%A5%E9%A1%B6%E7%82%B9.vba",
+      "downloadUrl": "",
       "sha256": "4751ef4ba31e02538f9c347ac69cb9c942321ee0c4cb3a3e6d3300c9cc616242",
       "size": 2570
     },
@@ -1041,7 +1043,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/同步所选顶点.vba",
       "remotePath": "zh-CN/04_形状与顶点/同步所选顶点.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E5%90%8C%E6%AD%A5%E6%89%80%E9%80%89%E9%A1%B6%E7%82%B9.vba",
+      "downloadUrl": "",
       "sha256": "ec8e5383e63741c8bcbea930023655a804b1d032bd2bbb23c6d0056ab16aa6e8",
       "size": 2593
     },
@@ -1057,7 +1059,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/形状文字反相.vba",
       "remotePath": "zh-CN/04_形状与顶点/形状文字反相.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E5%BD%A2%E7%8A%B6%E6%96%87%E5%AD%97%E5%8F%8D%E7%9B%B8.vba",
+      "downloadUrl": "",
       "sha256": "6434b530c066e4610a5f3182c7c744ab1c875961485a2ecb75204faf4196f28b",
       "size": 2105
     },
@@ -1073,7 +1075,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/旋转拉直.vba",
       "remotePath": "zh-CN/04_形状与顶点/旋转拉直.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E6%97%8B%E8%BD%AC%E6%8B%89%E7%9B%B4.vba",
+      "downloadUrl": "",
       "sha256": "f93b0051073c116995b540483cbfa8f9564eb0d4be3f09c2bee0b08ec3dd1aa5",
       "size": 3492
     },
@@ -1089,7 +1091,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/以点成形.vba",
       "remotePath": "zh-CN/04_形状与顶点/以点成形.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E4%BB%A5%E7%82%B9%E6%88%90%E5%BD%A2.vba",
+      "downloadUrl": "",
       "sha256": "527e3d38e5fcb7b5c0d12a7e96b4662234d9d265ed0194aeb4553cdc55972146",
       "size": 2560
     },
@@ -1105,7 +1107,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/粘贴SVG.vba",
       "remotePath": "zh-CN/04_形状与顶点/粘贴SVG.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E7%B2%98%E8%B4%B4SVG.vba",
+      "downloadUrl": "",
       "sha256": "e2fca58b9b6b586d843437bb155b4fe456f30734fe0c4910b263539b6990b72f",
       "size": 6738
     },
@@ -1121,7 +1123,7 @@
       "version": "1.0.0",
       "relativePath": "04_形状与顶点/转为顶点形状.vba",
       "remotePath": "zh-CN/04_形状与顶点/转为顶点形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/04_%E5%BD%A2%E7%8A%B6%E4%B8%8E%E9%A1%B6%E7%82%B9/%E8%BD%AC%E4%B8%BA%E9%A1%B6%E7%82%B9%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "08b69f6d84b7b9173b3ed7c8b89c235841edcf0fac22c307598d5709be4df806",
       "size": 2277
     },
@@ -1137,7 +1139,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/按符号拆分.vba",
       "remotePath": "zh-CN/05_文字与排版/按符号拆分.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%8C%89%E7%AC%A6%E5%8F%B7%E6%8B%86%E5%88%86.vba",
+      "downloadUrl": "",
       "sha256": "b53bd34851f6501ba47e8999fa1c69a21b0f6bb1b9ad186ab51750c921fe30ea",
       "size": 3508
     },
@@ -1153,7 +1155,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/变量文本.vba",
       "remotePath": "zh-CN/05_文字与排版/变量文本.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E5%8F%98%E9%87%8F%E6%96%87%E6%9C%AC.vba",
+      "downloadUrl": "",
       "sha256": "37fccbf5ba80468b6b3df0ee6cab23f3dc4a928832291dbf2f40bfa14a88b9a5",
       "size": 20067
     },
@@ -1169,7 +1171,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/拆成单字.vba",
       "remotePath": "zh-CN/05_文字与排版/拆成单字.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%8B%86%E6%88%90%E5%8D%95%E5%AD%97.vba",
+      "downloadUrl": "",
       "sha256": "69f6ba857891133b5bf816704c9e74584302ccd40a83939d3f99de698cfb1451",
       "size": 14573
     },
@@ -1185,7 +1187,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/拆成多段.vba",
       "remotePath": "zh-CN/05_文字与排版/拆成多段.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%8B%86%E6%88%90%E5%A4%9A%E6%AE%B5.vba",
+      "downloadUrl": "",
       "sha256": "2a71dc210565ccfec90bda81209120c3517453dd55a1a1307c2740dda34b605d",
       "size": 15027
     },
@@ -1201,7 +1203,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/拆成多行.vba",
       "remotePath": "zh-CN/05_文字与排版/拆成多行.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%8B%86%E6%88%90%E5%A4%9A%E8%A1%8C.vba",
+      "downloadUrl": "",
       "sha256": "ad7f875a2bb386152cc393b88c8b29a6e51eba2f4846b478a762a3df47cfe979",
       "size": 14822
     },
@@ -1217,7 +1219,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/单字矢量.vba",
       "remotePath": "zh-CN/05_文字与排版/单字矢量.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E5%8D%95%E5%AD%97%E7%9F%A2%E9%87%8F.vba",
+      "downloadUrl": "",
       "sha256": "220720114c9164d4d81033ca2d9a6fa87ddc4c2a8301026a31052122e766a97f",
       "size": 9504
     },
@@ -1233,7 +1235,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/段落矢量.vba",
       "remotePath": "zh-CN/05_文字与排版/段落矢量.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%AE%B5%E8%90%BD%E7%9F%A2%E9%87%8F.vba",
+      "downloadUrl": "",
       "sha256": "ddb56621f4759c874ef502488c748b384c00d3943b77d1a62be46e69fae4302f",
       "size": 23790
     },
@@ -1249,7 +1251,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/还原文字.vba",
       "remotePath": "zh-CN/05_文字与排版/还原文字.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%BF%98%E5%8E%9F%E6%96%87%E5%AD%97.vba",
+      "downloadUrl": "",
       "sha256": "c9e746f869587b28f22df831e173016eb15e832c49db78a069d32e36c7f2ff64",
       "size": 6481
     },
@@ -1265,7 +1267,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/合并文本.vba",
       "remotePath": "zh-CN/05_文字与排版/合并文本.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E5%90%88%E5%B9%B6%E6%96%87%E6%9C%AC.vba",
+      "downloadUrl": "",
       "sha256": "f3eebaec5a9f75835dde74695f4f9613530e06330f3596fb437793eeee69748b",
       "size": 4959
     },
@@ -1281,7 +1283,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/恢复文本默认边距.vba",
       "remotePath": "zh-CN/05_文字与排版/恢复文本默认边距.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%81%A2%E5%A4%8D%E6%96%87%E6%9C%AC%E9%BB%98%E8%AE%A4%E8%BE%B9%E8%B7%9D.vba",
+      "downloadUrl": "",
       "sha256": "46cf824a40088e616c72dcb50a1dcc5ea7f0f8cb251e4c230ebe25282717083f",
       "size": 3719
     },
@@ -1297,7 +1299,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/检测落单文字.vba",
       "remotePath": "zh-CN/05_文字与排版/检测落单文字.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%A3%80%E6%B5%8B%E8%90%BD%E5%8D%95%E6%96%87%E5%AD%97.vba",
+      "downloadUrl": "",
       "sha256": "05e9a5ca61ee74c18d738bc69cbfa95291f59348ab0db962cf87e50a5151e5b6",
       "size": 2188
     },
@@ -1313,7 +1315,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/交换文本.vba",
       "remotePath": "zh-CN/05_文字与排版/交换文本.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E4%BA%A4%E6%8D%A2%E6%96%87%E6%9C%AC.vba",
+      "downloadUrl": "",
       "sha256": "606bdf766921eddb6a2b81d772ba997362a27903d61f587b48c82468cce8b5b6",
       "size": 2520
     },
@@ -1329,7 +1331,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/批量改字.vba",
       "remotePath": "zh-CN/05_文字与排版/批量改字.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%89%B9%E9%87%8F%E6%94%B9%E5%AD%97.vba",
+      "downloadUrl": "",
       "sha256": "40ab2a347fa214842b59d6cc22515237da2807e521921167e796b2356ea7effa",
       "size": 2846
     },
@@ -1345,7 +1347,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/批量替换文本.vba",
       "remotePath": "zh-CN/05_文字与排版/批量替换文本.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%89%B9%E9%87%8F%E6%9B%BF%E6%8D%A2%E6%96%87%E6%9C%AC.vba",
+      "downloadUrl": "",
       "sha256": "cba006945808601c284cb7e2f28db550fd605bc30b80b6806247bd46ca83d802",
       "size": 3554
     },
@@ -1361,7 +1363,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/切换单行换行.vba",
       "remotePath": "zh-CN/05_文字与排版/切换单行换行.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E5%88%87%E6%8D%A2%E5%8D%95%E8%A1%8C%E6%8D%A2%E8%A1%8C.vba",
+      "downloadUrl": "",
       "sha256": "f8b7895cd056ae7d5ee6582bc3f40ff8078d1ab845b74d3401554e0a12f0a953",
       "size": 4639
     },
@@ -1377,7 +1379,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/删除空格.vba",
       "remotePath": "zh-CN/05_文字与排版/删除空格.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E5%88%A0%E9%99%A4%E7%A9%BA%E6%A0%BC.vba",
+      "downloadUrl": "",
       "sha256": "a22e81e67e13651f9caf10f93ea43a377d47565678b5065f9e6c527a98704296",
       "size": 3660
     },
@@ -1393,7 +1395,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/删除空行.vba",
       "remotePath": "zh-CN/05_文字与排版/删除空行.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E5%88%A0%E9%99%A4%E7%A9%BA%E8%A1%8C.vba",
+      "downloadUrl": "",
       "sha256": "b61c305fe34982518f80e6bf086de9f611adb78e4a3614947914097703caea7e",
       "size": 3631
     },
@@ -1409,7 +1411,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/顺序编号.vba",
       "remotePath": "zh-CN/05_文字与排版/顺序编号.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E9%A1%BA%E5%BA%8F%E7%BC%96%E5%8F%B7.vba",
+      "downloadUrl": "",
       "sha256": "50dd9b18e98a60652ff026bf6e2f5bb84402349fc2f8e419c4d4f9df2cc4fcb4",
       "size": 4050
     },
@@ -1425,7 +1427,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/提取PPT文字.vba",
       "remotePath": "zh-CN/05_文字与排版/提取PPT文字.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%8F%90%E5%8F%96PPT%E6%96%87%E5%AD%97.vba",
+      "downloadUrl": "",
       "sha256": "75f8b6d7dc1c8c102b2d60a4425d6162b4961443f8cdf8e3829d04d5633f0486",
       "size": 6195
     },
@@ -1441,7 +1443,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/添加至备注末尾.vba",
       "remotePath": "zh-CN/05_文字与排版/添加至备注末尾.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%B7%BB%E5%8A%A0%E8%87%B3%E5%A4%87%E6%B3%A8%E6%9C%AB%E5%B0%BE.vba",
+      "downloadUrl": "",
       "sha256": "f2f8757a378aaa4bc7918309e41b9fcc38ced919e544084c1438cd3ed04658e1",
       "size": 1823
     },
@@ -1457,7 +1459,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/文本零边距.vba",
       "remotePath": "zh-CN/05_文字与排版/文本零边距.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%96%87%E6%9C%AC%E9%9B%B6%E8%BE%B9%E8%B7%9D.vba",
+      "downloadUrl": "",
       "sha256": "e36d7e7f3c687708d3afa74b62bb6b8bf4bb87cdf6875754a6eadb53e7f37392",
       "size": 3726
     },
@@ -1473,7 +1475,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/文本缩进.vba",
       "remotePath": "zh-CN/05_文字与排版/文本缩进.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E6%96%87%E6%9C%AC%E7%BC%A9%E8%BF%9B.vba",
+      "downloadUrl": "",
       "sha256": "0076803fed128f129e31f9e790425d04751626c337deeca41b3289650d21f079",
       "size": 3033
     },
@@ -1489,7 +1491,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距1.0倍.vba",
       "remotePath": "zh-CN/05_文字与排版/行距1.0倍.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D1.0%E5%80%8D.vba",
+      "downloadUrl": "",
       "sha256": "2549a9f6a9c6d8d02928654cbb8aa86fa85e7604cb6d71432f14b5d94dcb9653",
       "size": 4917
     },
@@ -1505,7 +1507,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距1.1倍.vba",
       "remotePath": "zh-CN/05_文字与排版/行距1.1倍.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D1.1%E5%80%8D.vba",
+      "downloadUrl": "",
       "sha256": "f43fc0c720709e1195bb51c2f0dfc4c32a2e8b09d48db531fb56e3226b2079d1",
       "size": 4917
     },
@@ -1521,7 +1523,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距1.2倍.vba",
       "remotePath": "zh-CN/05_文字与排版/行距1.2倍.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D1.2%E5%80%8D.vba",
+      "downloadUrl": "",
       "sha256": "254202e669296a2503545d6153ee8b366d619be52eba475e3edf059f2736a6f8",
       "size": 4917
     },
@@ -1537,7 +1539,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距1.3倍.vba",
       "remotePath": "zh-CN/05_文字与排版/行距1.3倍.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D1.3%E5%80%8D.vba",
+      "downloadUrl": "",
       "sha256": "0c0def84d4a8cb8aad0f4170ca98fac2ecf0f934fa3133699b2ab610d0f68080",
       "size": 4917
     },
@@ -1553,7 +1555,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距1.4倍.vba",
       "remotePath": "zh-CN/05_文字与排版/行距1.4倍.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D1.4%E5%80%8D.vba",
+      "downloadUrl": "",
       "sha256": "590691a7ecbd793042396a426831992b01052b4515cf359e2e6b3f9cf908af78",
       "size": 4943
     },
@@ -1569,7 +1571,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距1.5倍.vba",
       "remotePath": "zh-CN/05_文字与排版/行距1.5倍.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D1.5%E5%80%8D.vba",
+      "downloadUrl": "",
       "sha256": "4ba828e3a76f6b79c5a894811714e93ff8627826200f4189ae1d1064ca28d509",
       "size": 4917
     },
@@ -1585,7 +1587,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距2.0倍.vba",
       "remotePath": "zh-CN/05_文字与排版/行距2.0倍.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D2.0%E5%80%8D.vba",
+      "downloadUrl": "",
       "sha256": "134aaedb7b29810c68025d5b3613973397c07da9fb63090db06666a7adb48a2c",
       "size": 4917
     },
@@ -1601,7 +1603,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距3.0倍.vba",
       "remotePath": "zh-CN/05_文字与排版/行距3.0倍.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D3.0%E5%80%8D.vba",
+      "downloadUrl": "",
       "sha256": "aaa11b27ade9687daec9c9280b15ed899ab6ebc043ae32433d492344b29ea5eb",
       "size": 4917
     },
@@ -1617,7 +1619,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/行距归零.vba",
       "remotePath": "zh-CN/05_文字与排版/行距归零.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%A1%8C%E8%B7%9D%E5%BD%92%E9%9B%B6.vba",
+      "downloadUrl": "",
       "sha256": "f25e8804a61906f48904299964b104ae15883a1d8bcd339164e3357e55b29cfa",
       "size": 4918
     },
@@ -1633,7 +1635,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/选定符号换行.vba",
       "remotePath": "zh-CN/05_文字与排版/选定符号换行.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E9%80%89%E5%AE%9A%E7%AC%A6%E5%8F%B7%E6%8D%A2%E8%A1%8C.vba",
+      "downloadUrl": "",
       "sha256": "1e6b1359f94cf8f78969db1014741cd44c025ba6b4109884b53b9845304a6a21",
       "size": 2765
     },
@@ -1649,7 +1651,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/重置文本框.vba",
       "remotePath": "zh-CN/05_文字与排版/重置文本框.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E9%87%8D%E7%BD%AE%E6%96%87%E6%9C%AC%E6%A1%86.vba",
+      "downloadUrl": "",
       "sha256": "65ad048b14d996275a80a6f6792acd4cee904c7de7b21ce43f50d1c2d41dc3f1",
       "size": 6805
     },
@@ -1665,7 +1667,7 @@
       "version": "1.0.0",
       "relativePath": "05_文字与排版/自定义行距.vba",
       "remotePath": "zh-CN/05_文字与排版/自定义行距.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/05_%E6%96%87%E5%AD%97%E4%B8%8E%E6%8E%92%E7%89%88/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%A1%8C%E8%B7%9D.vba",
+      "downloadUrl": "",
       "sha256": "e81ab408f0b20d9fd3ffff196f49141bea89683fadfdc549c85d77d2c7079118",
       "size": 5009
     },
@@ -1681,7 +1683,7 @@
       "version": "1.0.0",
       "relativePath": "06_字体/拆分部首.vba",
       "remotePath": "zh-CN/06_字体/拆分部首.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/06_%E5%AD%97%E4%BD%93/%E6%8B%86%E5%88%86%E9%83%A8%E9%A6%96.vba",
+      "downloadUrl": "",
       "sha256": "e31786a43012657ff3f2775dad98e7e29b4a60f2727e820b13b7231208c7ec2c",
       "size": 5805
     },
@@ -1697,7 +1699,7 @@
       "version": "1.0.0",
       "relativePath": "06_字体/减小字号.vba",
       "remotePath": "zh-CN/06_字体/减小字号.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/06_%E5%AD%97%E4%BD%93/%E5%87%8F%E5%B0%8F%E5%AD%97%E5%8F%B7.vba",
+      "downloadUrl": "",
       "sha256": "8dd0ca60ffdede97fdc32b6b14beb90d7f94b84ad47a7bafdbaea8e6bcb2bb3a",
       "size": 5065
     },
@@ -1713,7 +1715,7 @@
       "version": "1.0.0",
       "relativePath": "06_字体/增加字号.vba",
       "remotePath": "zh-CN/06_字体/增加字号.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/06_%E5%AD%97%E4%BD%93/%E5%A2%9E%E5%8A%A0%E5%AD%97%E5%8F%B7.vba",
+      "downloadUrl": "",
       "sha256": "80ea7fadc3e4d335e57f1c6ed485f97260e7726abb2762bfdc5004e547275973",
       "size": 5158
     },
@@ -1729,7 +1731,7 @@
       "version": "1.0.0",
       "relativePath": "06_字体/主题标题字体.vba",
       "remotePath": "zh-CN/06_字体/主题标题字体.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/06_%E5%AD%97%E4%BD%93/%E4%B8%BB%E9%A2%98%E6%A0%87%E9%A2%98%E5%AD%97%E4%BD%93.vba",
+      "downloadUrl": "",
       "sha256": "4ecb30349313c49de617321324df60d168305eb1021b4f2c7219db116cfbc1ad",
       "size": 6250
     },
@@ -1745,7 +1747,7 @@
       "version": "1.0.0",
       "relativePath": "06_字体/主题正文字体.vba",
       "remotePath": "zh-CN/06_字体/主题正文字体.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/06_%E5%AD%97%E4%BD%93/%E4%B8%BB%E9%A2%98%E6%AD%A3%E6%96%87%E5%AD%97%E4%BD%93.vba",
+      "downloadUrl": "",
       "sha256": "6776659b3e33dd55d2f31246a66a0e9c2418dd63619b6e8821d59220e957cb11",
       "size": 7508
     },
@@ -1761,7 +1763,7 @@
       "version": "1.0.0",
       "relativePath": "06_字体/字体备注.vba",
       "remotePath": "zh-CN/06_字体/字体备注.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/06_%E5%AD%97%E4%BD%93/%E5%AD%97%E4%BD%93%E5%A4%87%E6%B3%A8.vba",
+      "downloadUrl": "",
       "sha256": "56194d22f9c77e4af9a958dff66d4e29b4cde0bd758c5f7db7930d063e12925f",
       "size": 9188
     },
@@ -1777,7 +1779,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/多图适合.vba",
       "remotePath": "zh-CN/07_图片/多图适合.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E5%A4%9A%E5%9B%BE%E9%80%82%E5%90%88.vba",
+      "downloadUrl": "",
       "sha256": "1d57ed5a0f4c50e182181923eeb13016a0b4520256dccbdc7ccc3fe524db1fcb",
       "size": 3395
     },
@@ -1793,7 +1795,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/多图填充.vba",
       "remotePath": "zh-CN/07_图片/多图填充.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E5%A4%9A%E5%9B%BE%E5%A1%AB%E5%85%85.vba",
+      "downloadUrl": "",
       "sha256": "7981ee15a55ef805a3753e3dfc3499550618a6a1113cc2a4d4c23ff3eca99b91",
       "size": 3310
     },
@@ -1809,7 +1811,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/后选填充.vba",
       "remotePath": "zh-CN/07_图片/后选填充.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E5%90%8E%E9%80%89%E5%A1%AB%E5%85%85.vba",
+      "downloadUrl": "",
       "sha256": "26adeedb2412d5f1ed604190cb95be53a4e86b33a47800cb72d79014eea027fc",
       "size": 2995
     },
@@ -1825,7 +1827,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/批量填充图片.vba",
       "remotePath": "zh-CN/07_图片/批量填充图片.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E6%89%B9%E9%87%8F%E5%A1%AB%E5%85%85%E5%9B%BE%E7%89%87.vba",
+      "downloadUrl": "",
       "sha256": "2281a29605a81abdbd94e30ffcbfc6c250f4668981f111e167a66266f7047c52",
       "size": 7075
     },
@@ -1841,7 +1843,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/替换图片.vba",
       "remotePath": "zh-CN/07_图片/替换图片.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E6%9B%BF%E6%8D%A2%E5%9B%BE%E7%89%87.vba",
+      "downloadUrl": "",
       "sha256": "6ff2a588b480a1e882fd4bfad8b4f78cd49c3aec991f5a242b9ba3f0135328e6",
       "size": 6733
     },
@@ -1857,7 +1859,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/统一裁剪.vba",
       "remotePath": "zh-CN/07_图片/统一裁剪.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E7%BB%9F%E4%B8%80%E8%A3%81%E5%89%AA.vba",
+      "downloadUrl": "",
       "sha256": "02c1c0e9beae4d6c6c0dc8f2d135641fbef4e85c04f0fe2c5170eefac52f3714",
       "size": 6086
     },
@@ -1873,7 +1875,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/图片补全.vba",
       "remotePath": "zh-CN/07_图片/图片补全.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E5%9B%BE%E7%89%87%E8%A1%A5%E5%85%A8.vba",
+      "downloadUrl": "",
       "sha256": "5e99af9360e4b607661c6883416f9b589b9ec9c40a40a3527fa53a60a17639d2",
       "size": 8501
     },
@@ -1889,7 +1891,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/图转形状.vba",
       "remotePath": "zh-CN/07_图片/图转形状.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E5%9B%BE%E8%BD%AC%E5%BD%A2%E7%8A%B6.vba",
+      "downloadUrl": "",
       "sha256": "53868d8a2900aafe786afd9cd6bd0368ecab69cef6e75bb0a8d545674e16b740",
       "size": 3112
     },
@@ -1905,7 +1907,7 @@
       "version": "1.0.0",
       "relativePath": "07_图片/原位转图.vba",
       "remotePath": "zh-CN/07_图片/原位转图.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/07_%E5%9B%BE%E7%89%87/%E5%8E%9F%E4%BD%8D%E8%BD%AC%E5%9B%BE.vba",
+      "downloadUrl": "",
       "sha256": "d82c88b4d8578e6b4c8a3d901ceca0ed9335fde0b0ef81407ee630232b65dc59",
       "size": 14433
     },
@@ -1921,7 +1923,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/清除最近颜色.vba",
       "remotePath": "zh-CN/08_样式与颜色/清除最近颜色.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E6%B8%85%E9%99%A4%E6%9C%80%E8%BF%91%E9%A2%9C%E8%89%B2.vba",
+      "downloadUrl": "",
       "sha256": "5aea8afb27068ae8eb1bcc3d4cfeb4d388b2d121e4d78e1a3b8077e7625b92f1",
       "size": 2112
     },
@@ -1937,7 +1939,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/随机颜色.vba",
       "remotePath": "zh-CN/08_样式与颜色/随机颜色.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E9%9A%8F%E6%9C%BA%E9%A2%9C%E8%89%B2.vba",
+      "downloadUrl": "",
       "sha256": "d5b64f11ba31648029dd34f46aae865b14f08885065004ab289e1f211271bbad",
       "size": 5458
     },
@@ -1953,7 +1955,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/提取渐变色块.vba",
       "remotePath": "zh-CN/08_样式与颜色/提取渐变色块.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E6%8F%90%E5%8F%96%E6%B8%90%E5%8F%98%E8%89%B2%E5%9D%97.vba",
+      "downloadUrl": "",
       "sha256": "8c8b0f44f2f1ae87840cfa5ff1597a0ce79fa7262480ae6f9850f7fb26639fb5",
       "size": 3299
     },
@@ -1969,7 +1971,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/添加到最近颜色.vba",
       "remotePath": "zh-CN/08_样式与颜色/添加到最近颜色.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E6%B7%BB%E5%8A%A0%E5%88%B0%E6%9C%80%E8%BF%91%E9%A2%9C%E8%89%B2.vba",
+      "downloadUrl": "",
       "sha256": "5b006952f9cfd7061e4d2b6ad8c5031f36bd2096090343a41c80701443eb2131",
       "size": 2945
     },
@@ -1985,7 +1987,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/填充颜色互转.vba",
       "remotePath": "zh-CN/08_样式与颜色/填充颜色互转.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E5%A1%AB%E5%85%85%E9%A2%9C%E8%89%B2%E4%BA%92%E8%BD%AC.vba",
+      "downloadUrl": "",
       "sha256": "e5d62bb951f92a564a058cbe0d26e45065e5766177b2ff420ac17f2f58aeaecb",
       "size": 4010
     },
@@ -2001,7 +2003,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一比例16比9.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一比例16比9.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%AF%94%E4%BE%8B16%E6%AF%949.vba",
+      "downloadUrl": "",
       "sha256": "88bed1e7edd3d33950155b9ecd9718a918adc8a6aca925776a74f61479ca53c2",
       "size": 8934
     },
@@ -2017,7 +2019,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一比例1比1.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一比例1比1.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%AF%94%E4%BE%8B1%E6%AF%941.vba",
+      "downloadUrl": "",
       "sha256": "14db119f2d535203ba54ad98cf95538151f2b504ca7dca055b3988bd22ab28f3",
       "size": 8929
     },
@@ -2033,7 +2035,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一比例4比3.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一比例4比3.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%AF%94%E4%BE%8B4%E6%AF%943.vba",
+      "downloadUrl": "",
       "sha256": "caac8aeba35ffe875c436a72f77541beceb86ba6d7661799e4f85dc9eee5b8ab",
       "size": 8929
     },
@@ -2049,7 +2051,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一比例9比16.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一比例9比16.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%AF%94%E4%BE%8B9%E6%AF%9416.vba",
+      "downloadUrl": "",
       "sha256": "47f7575121e59ea12b3098a6bff5c606bea846a0bd93419fbe43d84ff71a8d7a",
       "size": 8934
     },
@@ -2065,7 +2067,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一大小.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一大小.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%B0%8F.vba",
+      "downloadUrl": "",
       "sha256": "0fb17ed78ebda22a4806b9db30c5fc164179b798f8111686fdbf36a15daa8f1a",
       "size": 9222
     },
@@ -2081,7 +2083,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一高度.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一高度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E9%AB%98%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "0a98ca0364a2b4bde78151b33aec2b845982c0575f69b473cc06c4c3fc0ad46f",
       "size": 10337
     },
@@ -2097,7 +2099,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一渐变填充.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一渐变填充.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%B8%90%E5%8F%98%E5%A1%AB%E5%85%85.vba",
+      "downloadUrl": "",
       "sha256": "52521a1b57ca94107344783c9690f1dfdff666fc5c9c1cf466ce5c5b2339a9f1",
       "size": 12592
     },
@@ -2113,7 +2115,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一角度.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一角度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E8%A7%92%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "1075128aa86e70c81ebe12b7435b5c7072be76ea24052780b1f3586b6b74fd62",
       "size": 10310
     },
@@ -2129,7 +2131,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一宽度.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一宽度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%AE%BD%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "7c1934bdaa62e8e549d2f205cfbc442ad5b71eaa1ded55e443bd0f383d5f26ce",
       "size": 10329
     },
@@ -2145,7 +2147,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一文字发光.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一文字发光.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%96%87%E5%AD%97%E5%8F%91%E5%85%89.vba",
+      "downloadUrl": "",
       "sha256": "c5c0a8fc95a524a36b3fb8f8285a0076d397418f9518478621c634d4aae65913",
       "size": 28902
     },
@@ -2161,7 +2163,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一文字三维格式.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一文字三维格式.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%96%87%E5%AD%97%E4%B8%89%E7%BB%B4%E6%A0%BC%E5%BC%8F.vba",
+      "downloadUrl": "",
       "sha256": "dcd9fe7fb1f8a325f57e7ba4b4e61070bbe0d87d153832c9eb8557974a3663a2",
       "size": 29173
     },
@@ -2177,7 +2179,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一文字三维旋转.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一文字三维旋转.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%96%87%E5%AD%97%E4%B8%89%E7%BB%B4%E6%97%8B%E8%BD%AC.vba",
+      "downloadUrl": "",
       "sha256": "32e8fd63d19332d1514fcfd92c7195ee107fe569edf6a1f2305cbb7d9ce1e6fd",
       "size": 29174
     },
@@ -2193,7 +2195,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一文字阴影.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一文字阴影.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%96%87%E5%AD%97%E9%98%B4%E5%BD%B1.vba",
+      "downloadUrl": "",
       "sha256": "7c89f9754125f9bdeee69f0dc592c60a91778c1a3049beef6be4e36df391515c",
       "size": 28854
     },
@@ -2209,7 +2211,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一文字映像.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一文字映像.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E6%96%87%E5%AD%97%E6%98%A0%E5%83%8F.vba",
+      "downloadUrl": "",
       "sha256": "25331b7c407082fa8c68a3088468f74f525c6b9819dbd5394adb284bcd060f03",
       "size": 28935
     },
@@ -2225,7 +2227,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一形状发光.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一形状发光.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%BD%A2%E7%8A%B6%E5%8F%91%E5%85%89.vba",
+      "downloadUrl": "",
       "sha256": "dbc4e2fab272f09c80dda651fa0343b44c10926673b92ff0ea73b282d315a9c5",
       "size": 27777
     },
@@ -2241,7 +2243,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一形状柔化边缘.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一形状柔化边缘.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%BD%A2%E7%8A%B6%E6%9F%94%E5%8C%96%E8%BE%B9%E7%BC%98.vba",
+      "downloadUrl": "",
       "sha256": "2cd4eaf7a71cfb0aa416de90e9577520b8603694a79374ec30b0d4f09d64c13c",
       "size": 27814
     },
@@ -2257,7 +2259,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一形状三维格式.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一形状三维格式.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%BD%A2%E7%8A%B6%E4%B8%89%E7%BB%B4%E6%A0%BC%E5%BC%8F.vba",
+      "downloadUrl": "",
       "sha256": "7f16c9bdf6f3458459127109e3a4d02697be76398c89b48d8621f35f2c890729",
       "size": 28159
     },
@@ -2273,7 +2275,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一形状三维旋转.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一形状三维旋转.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%BD%A2%E7%8A%B6%E4%B8%89%E7%BB%B4%E6%97%8B%E8%BD%AC.vba",
+      "downloadUrl": "",
       "sha256": "4c3768dd30168822389b286f1625daea4d7cac219868135e98f8eadd24e4cfa7",
       "size": 28511
     },
@@ -2289,7 +2291,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一形状阴影.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一形状阴影.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%BD%A2%E7%8A%B6%E9%98%B4%E5%BD%B1.vba",
+      "downloadUrl": "",
       "sha256": "34b0fa288ea256a9d2aa5f444c6d01bb2aaa86f96810aaa97620052087883e05",
       "size": 27753
     },
@@ -2305,7 +2307,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一形状映像.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一形状映像.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%BD%A2%E7%8A%B6%E6%98%A0%E5%83%8F.vba",
+      "downloadUrl": "",
       "sha256": "2631bdc1b0478a172d10c669b6063e07f68b2cf1274306c2b9ffa668d43169cc",
       "size": 27944
     },
@@ -2321,7 +2323,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一圆角大小.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一圆角大小.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E5%9C%86%E8%A7%92%E5%A4%A7%E5%B0%8F.vba",
+      "downloadUrl": "",
       "sha256": "5f04080631da236aad420574a49832944af725bce65bafeee3381ba7491b2a64",
       "size": 9027
     },
@@ -2337,7 +2339,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/统一组样式.vba",
       "remotePath": "zh-CN/08_样式与颜色/统一组样式.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%BB%9F%E4%B8%80%E7%BB%84%E6%A0%B7%E5%BC%8F.vba",
+      "downloadUrl": "",
       "sha256": "6fa0a59873d2237799f5313988f9170d3a0ef732c0e331b10630c34e76f92540",
       "size": 7009
     },
@@ -2353,7 +2355,7 @@
       "version": "1.0.0",
       "relativePath": "08_样式与颜色/粘贴组件.vba",
       "remotePath": "zh-CN/08_样式与颜色/粘贴组件.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/08_%E6%A0%B7%E5%BC%8F%E4%B8%8E%E9%A2%9C%E8%89%B2/%E7%B2%98%E8%B4%B4%E7%BB%84%E4%BB%B6.vba",
+      "downloadUrl": "",
       "sha256": "b67c7c78a788cbb21e3cbc9e8485f2ca3460c4e7c18f4fb869ea34963aaede79",
       "size": 10360
     },
@@ -2369,7 +2371,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机大小.vba",
       "remotePath": "zh-CN/09_随机分布/随机大小.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E5%A4%A7%E5%B0%8F.vba",
+      "downloadUrl": "",
       "sha256": "3e28524031487c7e09cb209410ca8ca079188a6770cd9bb2eae2dc95e2b089c0",
       "size": 9799
     },
@@ -2385,7 +2387,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机高度.vba",
       "remotePath": "zh-CN/09_随机分布/随机高度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E9%AB%98%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "9dc32da9dcf2e4f643e0f980337a7b848b005be0696cfcc82943d4ccee160ba0",
       "size": 10828
     },
@@ -2401,7 +2403,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机宽度.vba",
       "remotePath": "zh-CN/09_随机分布/随机宽度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E5%AE%BD%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "8a47ad9bfe5cd3cecb663e50a85cc6e5d3f5747c9286b99d0c78bff36e83d621",
       "size": 10820
     },
@@ -2417,7 +2419,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机偏移位置.vba",
       "remotePath": "zh-CN/09_随机分布/随机偏移位置.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E5%81%8F%E7%A7%BB%E4%BD%8D%E7%BD%AE.vba",
+      "downloadUrl": "",
       "sha256": "9cfb00d1f7d662880bdb9e584cb9e1c36feab05f8572cdb197664d8c3a1cf190",
       "size": 9934
     },
@@ -2433,7 +2435,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机缩放大小.vba",
       "remotePath": "zh-CN/09_随机分布/随机缩放大小.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E7%BC%A9%E6%94%BE%E5%A4%A7%E5%B0%8F.vba",
+      "downloadUrl": "",
       "sha256": "4e40c7f1821597da720562f9c8daf4636b71f09a28f826a7e90ae27353103222",
       "size": 9733
     },
@@ -2449,7 +2451,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机透明度.vba",
       "remotePath": "zh-CN/09_随机分布/随机透明度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E9%80%8F%E6%98%8E%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "31498806fdb17ce609b98a75a87fafe01df349b2607d83a3b14bc55c9a30437e",
       "size": 5037
     },
@@ -2465,7 +2467,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机位置.vba",
       "remotePath": "zh-CN/09_随机分布/随机位置.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E4%BD%8D%E7%BD%AE.vba",
+      "downloadUrl": "",
       "sha256": "0e661bd265a3501d42c060894db436b22e9035b2a4257ab06a868744203eb8ec",
       "size": 16295
     },
@@ -2481,7 +2483,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机文字轮廓色.vba",
       "remotePath": "zh-CN/09_随机分布/随机文字轮廓色.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E6%96%87%E5%AD%97%E8%BD%AE%E5%BB%93%E8%89%B2.vba",
+      "downloadUrl": "",
       "sha256": "5e6157825e5a1a916115c0bf01a4186b28051799f695fc70c39cace27bc2152d",
       "size": 10704
     },
@@ -2497,7 +2499,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机文字填充色.vba",
       "remotePath": "zh-CN/09_随机分布/随机文字填充色.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E6%96%87%E5%AD%97%E5%A1%AB%E5%85%85%E8%89%B2.vba",
+      "downloadUrl": "",
       "sha256": "ab65ab37616ded003eacba3aadf32fd89e10a250ba51ca2b1523e5e7a938b4cc",
       "size": 10424
     },
@@ -2513,7 +2515,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机形状轮廓色.vba",
       "remotePath": "zh-CN/09_随机分布/随机形状轮廓色.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E5%BD%A2%E7%8A%B6%E8%BD%AE%E5%BB%93%E8%89%B2.vba",
+      "downloadUrl": "",
       "sha256": "9afb4260c872d47340c5f9e5eaa4178f0cf6b6f5e08d3aa3f040af79c2dd43aa",
       "size": 9909
     },
@@ -2529,7 +2531,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机形状填充色.vba",
       "remotePath": "zh-CN/09_随机分布/随机形状填充色.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E5%BD%A2%E7%8A%B6%E5%A1%AB%E5%85%85%E8%89%B2.vba",
+      "downloadUrl": "",
       "sha256": "298ea6441d471860569af59beff6b58493a5459ae1ce96954b59c4b75643399f",
       "size": 10420
     },
@@ -2545,7 +2547,7 @@
       "version": "1.0.0",
       "relativePath": "09_随机分布/随机旋转.vba",
       "remotePath": "zh-CN/09_随机分布/随机旋转.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/09_%E9%9A%8F%E6%9C%BA%E5%88%86%E5%B8%83/%E9%9A%8F%E6%9C%BA%E6%97%8B%E8%BD%AC.vba",
+      "downloadUrl": "",
       "sha256": "588d079ba92455504522ebc4e8c49ed2e975a695b25dcb410bcedbe305ef13e2",
       "size": 6034
     },
@@ -2561,7 +2563,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注半径.vba",
       "remotePath": "zh-CN/10_标注工具/标注半径.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E5%8D%8A%E5%BE%84.vba",
+      "downloadUrl": "",
       "sha256": "b8b1be7e8b1b3e3e63ad9d207ce552650b9fc4fc514df03dd6fe93716c3207a6",
       "size": 6553
     },
@@ -2577,7 +2579,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注高度.vba",
       "remotePath": "zh-CN/10_标注工具/标注高度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E9%AB%98%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "f70d9dd5dbd0a4a8bcb66ba048eab9e6243127b81a4d88bae4b64d91b3415a12",
       "size": 7680
     },
@@ -2593,7 +2595,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注宽度.vba",
       "remotePath": "zh-CN/10_标注工具/标注宽度.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E5%AE%BD%E5%BA%A6.vba",
+      "downloadUrl": "",
       "sha256": "b27465eb096506fb2d15d255299f8548098bc3b9a41ab9c67c2521921e4c7b50",
       "size": 7516
     },
@@ -2609,7 +2611,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注宽高.vba",
       "remotePath": "zh-CN/10_标注工具/标注宽高.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E5%AE%BD%E9%AB%98.vba",
+      "downloadUrl": "",
       "sha256": "9d027074c15c82bcecb3d7b9a4048687c9d148e13968474c2466a34c7723de11",
       "size": 8388
     },
@@ -2625,7 +2627,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注上边距.vba",
       "remotePath": "zh-CN/10_标注工具/标注上边距.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E4%B8%8A%E8%BE%B9%E8%B7%9D.vba",
+      "downloadUrl": "",
       "sha256": "2cc06085f1e8c394460d9f521fde8b0caaaaae566a15d9ff71bbd7eb3c6b28b7",
       "size": 7448
     },
@@ -2641,7 +2643,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注下边距.vba",
       "remotePath": "zh-CN/10_标注工具/标注下边距.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E4%B8%8B%E8%BE%B9%E8%B7%9D.vba",
+      "downloadUrl": "",
       "sha256": "377e532f726bcae366e7556cc716f4bab99ed66e6979875461348540feae5fba",
       "size": 7461
     },
@@ -2657,7 +2659,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注右边距.vba",
       "remotePath": "zh-CN/10_标注工具/标注右边距.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E5%8F%B3%E8%BE%B9%E8%B7%9D.vba",
+      "downloadUrl": "",
       "sha256": "6cc4668d7f75c520bd857a4f1d3482f00b1ecd2dd8b4955a19ee532d78226e45",
       "size": 7785
     },
@@ -2673,7 +2675,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注直径.vba",
       "remotePath": "zh-CN/10_标注工具/标注直径.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E7%9B%B4%E5%BE%84.vba",
+      "downloadUrl": "",
       "sha256": "7e68a9e1348f167d333faa6a44f4efaef12aeac3f8c3ef9280ad1766c1605517",
       "size": 6817
     },
@@ -2689,7 +2691,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注左边距.vba",
       "remotePath": "zh-CN/10_标注工具/标注左边距.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8%E5%B7%A6%E8%BE%B9%E8%B7%9D.vba",
+      "downloadUrl": "",
       "sha256": "76ecf5361aab5ec01958686f95a740928e4002c432c11081217d427d7d2ebbc8",
       "size": 7468
     },
@@ -2705,7 +2707,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/标注RGB色值.vba",
       "remotePath": "zh-CN/10_标注工具/标注RGB色值.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%A0%87%E6%B3%A8RGB%E8%89%B2%E5%80%BC.vba",
+      "downloadUrl": "",
       "sha256": "ea53ec9a27c398f1d46fa566763f83ce517d0bebf6e0e8bce43ecb8ef90ef5c8",
       "size": 5119
     },
@@ -2721,7 +2723,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/交换箭头.vba",
       "remotePath": "zh-CN/10_标注工具/交换箭头.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E4%BA%A4%E6%8D%A2%E7%AE%AD%E5%A4%B4.vba",
+      "downloadUrl": "",
       "sha256": "a69eb526ca32d3b61f92b843e9a0036fd6c29ebab9e70a6c55635ae2810a90f3",
       "size": 3276
     },
@@ -2737,7 +2739,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/显示图形圆心.vba",
       "remotePath": "zh-CN/10_标注工具/显示图形圆心.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%98%BE%E7%A4%BA%E5%9B%BE%E5%BD%A2%E5%9C%86%E5%BF%83.vba",
+      "downloadUrl": "",
       "sha256": "e4c63b3d9c31f0df15b313a89ced76ca2929dea6c5d9f9f6b338925b12edd362",
       "size": 3428
     },
@@ -2753,7 +2755,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/显示组合圆心.vba",
       "remotePath": "zh-CN/10_标注工具/显示组合圆心.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E6%98%BE%E7%A4%BA%E7%BB%84%E5%90%88%E5%9C%86%E5%BF%83.vba",
+      "downloadUrl": "",
       "sha256": "10a0c39ec75890dd814d9a9359888e4edd515a5ccddceb1e2f3d4bfd7a138a03",
       "size": 5762
     },
@@ -2769,7 +2771,7 @@
       "version": "1.0.0",
       "relativePath": "10_标注工具/直径画圆.vba",
       "remotePath": "zh-CN/10_标注工具/直径画圆.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/10_%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/%E7%9B%B4%E5%BE%84%E7%94%BB%E5%9C%86.vba",
+      "downloadUrl": "",
       "sha256": "92d2ad11936be6a270e7929ccdb51b3785838f93c33e65583cf5403b506f8d6b",
       "size": 4418
     },
@@ -2785,7 +2787,7 @@
       "version": "1.0.0",
       "relativePath": "11_动画/动画分解.vba",
       "remotePath": "zh-CN/11_动画/动画分解.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/11_%E5%8A%A8%E7%94%BB/%E5%8A%A8%E7%94%BB%E5%88%86%E8%A7%A3.vba",
+      "downloadUrl": "",
       "sha256": "d560fb56b6f6c1702396bd3181261414b9ef114ec9d34196fc572f3000fd1d43",
       "size": 3095
     },
@@ -2801,7 +2803,7 @@
       "version": "1.0.0",
       "relativePath": "11_动画/抖动动画.vba",
       "remotePath": "zh-CN/11_动画/抖动动画.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/11_%E5%8A%A8%E7%94%BB/%E6%8A%96%E5%8A%A8%E5%8A%A8%E7%94%BB.vba",
+      "downloadUrl": "",
       "sha256": "d7a3104310efc3d0795e690bd76eceb7f87e251f8cfdd1fee3297f1ced3b7ce4",
       "size": 5807
     },
@@ -2817,7 +2819,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/拆分PPT文件.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/拆分PPT文件.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E6%8B%86%E5%88%86PPT%E6%96%87%E4%BB%B6.vba",
+      "downloadUrl": "",
       "sha256": "1b5380d498d23ccc5e559d7407d28e67c7f82cd866d5b0194e9e7f2d09c12dea",
       "size": 19214
     },
@@ -2833,7 +2835,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/导出选定页视频.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/导出选定页视频.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%AF%BC%E5%87%BA%E9%80%89%E5%AE%9A%E9%A1%B5%E8%A7%86%E9%A2%91.vba",
+      "downloadUrl": "",
       "sha256": "e526aa795aa4c19167e8819d54278a36b7cacb7912b4d1e27fc121e451b8ab42",
       "size": 4117
     },
@@ -2849,7 +2851,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/复制到所有页.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/复制到所有页.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%A4%8D%E5%88%B6%E5%88%B0%E6%89%80%E6%9C%89%E9%A1%B5.vba",
+      "downloadUrl": "",
       "sha256": "25c2a0ebe5a9451823171135fa7e4b8af3598db0a644a8b7ca5e1e6434c9d800",
       "size": 2588
     },
@@ -2865,7 +2867,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/盖印图层.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/盖印图层.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E7%9B%96%E5%8D%B0%E5%9B%BE%E5%B1%82.vba",
+      "downloadUrl": "",
       "sha256": "c398a7020fe340c456adccedc602199be67b1608761849aa82bc60a5316d2773",
       "size": 4068
     },
@@ -2881,7 +2883,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/合并演示文稿.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/合并演示文稿.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%90%88%E5%B9%B6%E6%BC%94%E7%A4%BA%E6%96%87%E7%A8%BF.vba",
+      "downloadUrl": "",
       "sha256": "3f5b7c19dcef18cb8cbdec6c85a628016e270e493d5fe9b14a99978bee42208d",
       "size": 10553
     },
@@ -2897,7 +2899,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/删除空白幻灯片.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/删除空白幻灯片.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%88%A0%E9%99%A4%E7%A9%BA%E7%99%BD%E5%B9%BB%E7%81%AF%E7%89%87.vba",
+      "downloadUrl": "",
       "sha256": "15585b6b873039476de17accf0ab16f65ff4681f35ae7a2930dd163304312ff6",
       "size": 1898
     },
@@ -2913,7 +2915,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/删除所选范围.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/删除所选范围.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%88%A0%E9%99%A4%E6%89%80%E9%80%89%E8%8C%83%E5%9B%B4.vba",
+      "downloadUrl": "",
       "sha256": "ccd8de36f45a2a0f44074b477e87a9d2d372b450802ff92e6e6460accf753607",
       "size": 3624
     },
@@ -2929,7 +2931,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/删除所选页-备注.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/删除所选页-备注.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%88%A0%E9%99%A4%E6%89%80%E9%80%89%E9%A1%B5-%E5%A4%87%E6%B3%A8.vba",
+      "downloadUrl": "",
       "sha256": "10507e728565069bb0073e2c44aa9fd610324680d89e069b8463004252077053",
       "size": 3618
     },
@@ -2945,7 +2947,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/删除所选页-动画.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/删除所选页-动画.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%88%A0%E9%99%A4%E6%89%80%E9%80%89%E9%A1%B5-%E5%8A%A8%E7%94%BB.vba",
+      "downloadUrl": "",
       "sha256": "73a436b15e02ec2133c5d8bee6b8f4188ec44b8f313eaf30593af0b63a30fd71",
       "size": 4737
     },
@@ -2961,7 +2963,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/删除所选页-画外图形.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/删除所选页-画外图形.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%88%A0%E9%99%A4%E6%89%80%E9%80%89%E9%A1%B5-%E7%94%BB%E5%A4%96%E5%9B%BE%E5%BD%A2.vba",
+      "downloadUrl": "",
       "sha256": "023ebec91bfbd51296de2c059f14c040ab61cfbcf1d5adf704a44710a48227bc",
       "size": 4847
     },
@@ -2977,7 +2979,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/删除所选页-隐藏图层.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/删除所选页-隐藏图层.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%88%A0%E9%99%A4%E6%89%80%E9%80%89%E9%A1%B5-%E9%9A%90%E8%97%8F%E5%9B%BE%E5%B1%82.vba",
+      "downloadUrl": "",
       "sha256": "93d16e2af36543270710481bf393242a484030fe3905ed357636fdf0753e23dc",
       "size": 4327
     },
@@ -2993,7 +2995,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/删除无用版式.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/删除无用版式.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%88%A0%E9%99%A4%E6%97%A0%E7%94%A8%E7%89%88%E5%BC%8F.vba",
+      "downloadUrl": "",
       "sha256": "439551b78523a7909fdaefc2ffb481f5ec5d2cd9dd884e7e50e38f9970992762",
       "size": 2483
     },
@@ -3009,7 +3011,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/删除相同位置.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/删除相同位置.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%88%A0%E9%99%A4%E7%9B%B8%E5%90%8C%E4%BD%8D%E7%BD%AE.vba",
+      "downloadUrl": "",
       "sha256": "bf5c2afeee68da6ec9c7b1120260879b27a98a7bb10f9508d5e60d94418adbfb",
       "size": 2929
     },
@@ -3025,7 +3027,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/收藏幻灯片.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/收藏幻灯片.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E6%94%B6%E8%97%8F%E5%B9%BB%E7%81%AF%E7%89%87.vba",
+      "downloadUrl": "",
       "sha256": "17e0b911aab6b50c8e78256a2ab39fc5865d4a5d0273bb58a97282c4b400f594",
       "size": 6299
     },
@@ -3041,7 +3043,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/增量保存.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/增量保存.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E5%A2%9E%E9%87%8F%E4%BF%9D%E5%AD%98.vba",
+      "downloadUrl": "",
       "sha256": "078852e3369b8807fdee2bc9ffa87274ba1f182fa7761a7ce25f2bb6383cb39d",
       "size": 7862
     },
@@ -3057,7 +3059,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/粘贴到所选页.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/粘贴到所选页.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E7%B2%98%E8%B4%B4%E5%88%B0%E6%89%80%E9%80%89%E9%A1%B5.vba",
+      "downloadUrl": "",
       "sha256": "4ad6d2d62b7983941b0ca5f4e00052eab5c1ec4181c3f6711d88046d25ae9429",
       "size": 3623
     },
@@ -3073,7 +3075,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/转图片占位符.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/转图片占位符.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E8%BD%AC%E5%9B%BE%E7%89%87%E5%8D%A0%E4%BD%8D%E7%AC%A6.vba",
+      "downloadUrl": "",
       "sha256": "e97f69bd86c6640e8322dca6eb7eac5540704f18076897cf0136d04dcc1a5bf1",
       "size": 12355
     },
@@ -3089,7 +3091,7 @@
       "version": "1.0.0",
       "relativePath": "12_幻灯片与导出/转文本占位符.vba",
       "remotePath": "zh-CN/12_幻灯片与导出/转文本占位符.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/zh-CN/scripts/12_%E5%B9%BB%E7%81%AF%E7%89%87%E4%B8%8E%E5%AF%BC%E5%87%BA/%E8%BD%AC%E6%96%87%E6%9C%AC%E5%8D%A0%E4%BD%8D%E7%AC%A6.vba",
+      "downloadUrl": "",
       "sha256": "4a53719d43c0748ef142b1125fae1377a1cd164cc246173a70d4c785a8eadfc4",
       "size": 15386
     }

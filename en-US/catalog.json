@@ -3,7 +3,9 @@
   "locale": "en-US",
   "name": "ShibaPPT Official Scripts (ShibaVBA)",
   "repo": "Wonvy/ShibaVBA",
-  "updatedAt": "2026-12-07T06:12:25Z",
+  "updatedAt": "2026-12-07T06:20:43Z",
+  "bundleUrl": "https://dl.shibappt.com/vba/en-US/bundle.zip",
+  "bundleSha256": "d4f3bc10c1f7de79259855666c17bcacac05cf5f5dda27e8e0b9bcddc3bd5c87",
   "items": [
     {
       "id": "align-bottom",
@@ -17,7 +19,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Align Bottom.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Align Bottom.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Align%20Bottom.vba",
+      "downloadUrl": "",
       "sha256": "c9e12da44bbae28958af398910a126c93347551c47fbdb4080b87cce5bb8dd2b",
       "size": 19274
     },
@@ -33,7 +35,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Align Center Horizontal.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Align Center Horizontal.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Align%20Center%20Horizontal.vba",
+      "downloadUrl": "",
       "sha256": "e9da228a5e15172877907ece623c7fb5f76239cd801625969e4bef65fcbd5bd1",
       "size": 18789
     },
@@ -49,7 +51,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Align Left.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Align Left.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Align%20Left.vba",
+      "downloadUrl": "",
       "sha256": "914e029a900b5c5c9cc807f18ed8c5fac07cb8601c1cd75c1215b0ef408cc3c7",
       "size": 19389
     },
@@ -65,7 +67,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Align Middle Vertical.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Align Middle Vertical.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Align%20Middle%20Vertical.vba",
+      "downloadUrl": "",
       "sha256": "cc753bf6fe2ba1b4cbfa94b3b5fe89c7a3eb2a9a91dd9bd6e30ef44904d719a2",
       "size": 18822
     },
@@ -81,7 +83,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Align Right.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Align Right.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Align%20Right.vba",
+      "downloadUrl": "",
       "sha256": "c383a3a452e121289c14f324dc835f711f70c2f24f70b67eb30059a63b0a26e0",
       "size": 19378
     },
@@ -97,7 +99,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Align Top.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Align Top.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Align%20Top.vba",
+      "downloadUrl": "",
       "sha256": "6d39521a817e71688bff1a228a327061e33042ce0ab43e3c8cdbd4165d9c91c6",
       "size": 19293
     },
@@ -113,7 +115,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Center on Slide.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Center on Slide.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Center%20on%20Slide.vba",
+      "downloadUrl": "",
       "sha256": "b9b657c6698e84101a5f6d867c3aa24f2710bc87aefab0b383008b7bcde545fa",
       "size": 7182
     },
@@ -129,7 +131,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Enhanced Horizontal Distribute.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Enhanced Horizontal Distribute.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Enhanced%20Horizontal%20Distribute.vba",
+      "downloadUrl": "",
       "sha256": "37501543c53b38664b28ff06b02d21eb05f33291dca7a25ee7a2c902c3898833",
       "size": 4716
     },
@@ -145,7 +147,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Enhanced Vertical Distribute.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Enhanced Vertical Distribute.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Enhanced%20Vertical%20Distribute.vba",
+      "downloadUrl": "",
       "sha256": "1bc8853265499bd915ec22dcbca63195843736bbf44e1427a0a458df691bf9ab",
       "size": 4550
     },
@@ -161,7 +163,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Extend Downward.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Extend Downward.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Extend%20Downward.vba",
+      "downloadUrl": "",
       "sha256": "c3831d1fe349051d9adeebb54d8e85c43b2ad44205216f2aa5729892c3738453",
       "size": 2075
     },
@@ -177,7 +179,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Extend Leftward.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Extend Leftward.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Extend%20Leftward.vba",
+      "downloadUrl": "",
       "sha256": "66f7db4f0cbae79b9cb2012a2ae36982ee2404889a6373330acc688f47cdde99",
       "size": 2224
     },
@@ -193,7 +195,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Extend Rightward.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Extend Rightward.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Extend%20Rightward.vba",
+      "downloadUrl": "",
       "sha256": "85233ce2daad67865872d42e663863702d75b6acf05371ee5bbd70662ae52079",
       "size": 2129
     },
@@ -209,7 +211,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Extend Upward.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Extend Upward.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Extend%20Upward.vba",
+      "downloadUrl": "",
       "sha256": "6e456a727f44ef19593b9473749f3c0310a4b1c2c46ca249139359ef720e7858",
       "size": 1928
     },
@@ -225,7 +227,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Smart Horizontal Distribute.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Smart Horizontal Distribute.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Smart%20Horizontal%20Distribute.vba",
+      "downloadUrl": "",
       "sha256": "5df66da956db5c1e40d05684a6ee0319a9952b1bd984c5841570633f1e05d14f",
       "size": 18854
     },
@@ -241,7 +243,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Smart Vertical Distribute.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Smart Vertical Distribute.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Smart%20Vertical%20Distribute.vba",
+      "downloadUrl": "",
       "sha256": "0aaf02fb86d5f7cb71912a4521fb72b548c9186a7dbf0ee5f1992f9f34c70c26",
       "size": 18781
     },
@@ -257,7 +259,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Snap Horizontal Edge.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Snap Horizontal Edge.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Snap%20Horizontal%20Edge.vba",
+      "downloadUrl": "",
       "sha256": "be722c62534e7393b9fb0cb047641064e7d99c1613c7cab0e014196337798b74",
       "size": 2831
     },
@@ -273,7 +275,7 @@
       "version": "1.0.0",
       "relativePath": "01_Align_and_Distribute/Snap Vertical Edge.vba",
       "remotePath": "en-US/01_Align_and_Distribute/Snap Vertical Edge.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/01_Align_and_Distribute/Snap%20Vertical%20Edge.vba",
+      "downloadUrl": "",
       "sha256": "86c716d5798a19b741e2e907e3b8ca4aef531b3a02752a4f783d8d59a548af10",
       "size": 2957
     },
@@ -289,7 +291,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Add Layer Name Suffix.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Add Layer Name Suffix.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Add%20Layer%20Name%20Suffix.vba",
+      "downloadUrl": "",
       "sha256": "70400f457983df2daf0360cc961168f52ebc00f7fae944477f7c3e5685ef7524",
       "size": 1279
     },
@@ -305,7 +307,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Apply Mask.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Apply Mask.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Apply%20Mask.vba",
+      "downloadUrl": "",
       "sha256": "cdc6c3e956ccc3e2a45620f4509d61a4acb9a7a5ced243d52243bca73f345267",
       "size": 10505
     },
@@ -321,7 +323,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Batch Rename Layers Recursive.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Batch Rename Layers Recursive.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Batch%20Rename%20Layers%20Recursive.vba",
+      "downloadUrl": "",
       "sha256": "a7672ae5a2a6e31db2860cc6db0bafa275e592641c4307ffdd7c3872e82ffc36",
       "size": 3654
     },
@@ -337,7 +339,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Chain Select.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Chain Select.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Chain%20Select.vba",
+      "downloadUrl": "",
       "sha256": "0a1978cd2c3aa03f1d7bb6029f2f1ccef44035f70c7f30463832bdfbfafe579d",
       "size": 3155
     },
@@ -353,7 +355,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Crop to Slide.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Crop to Slide.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Crop%20to%20Slide.vba",
+      "downloadUrl": "",
       "sha256": "2f58aa863e858abde9277fab8c414fe6be08e5ad23c4d1402e29c9912933874d",
       "size": 5296
     },
@@ -369,7 +371,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Duplicate in Place.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Duplicate in Place.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Duplicate%20in%20Place.vba",
+      "downloadUrl": "",
       "sha256": "05a33be4b3f9c52e3742538945fdbc485d5bed7e3e4620ed45e49a734ca3ae45",
       "size": 6580
     },
@@ -385,7 +387,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Fill Slide Area.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Fill Slide Area.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Fill%20Slide%20Area.vba",
+      "downloadUrl": "",
       "sha256": "37aea6d55ec9fa8cabad9a90d0e4f6681942a638c83be74458f8d33e4e94af21",
       "size": 6046
     },
@@ -401,7 +403,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Invert or Chain Select.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Invert or Chain Select.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Invert%20or%20Chain%20Select.vba",
+      "downloadUrl": "",
       "sha256": "9eb67888691d9c10a5c77fb2facce29a0cdbb77c90af9e500e169f179f1bab50",
       "size": 2976
     },
@@ -417,7 +419,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Move Above Reference Layer.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Move Above Reference Layer.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Move%20Above%20Reference%20Layer.vba",
+      "downloadUrl": "",
       "sha256": "a27037ad12549e3cb84b77bce122cc72ca286fa65669056d2874260593dfa4ae",
       "size": 8577
     },
@@ -433,7 +435,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Move Below Reference Layer.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Move Below Reference Layer.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Move%20Below%20Reference%20Layer.vba",
+      "downloadUrl": "",
       "sha256": "35f35fb79dd6750495b988dbaaa14405079336759ab8d960b3d88eadba3bedd5",
       "size": 8637
     },
@@ -449,7 +451,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Rename All Layers to English.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Rename All Layers to English.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Rename%20All%20Layers%20to%20English.vba",
+      "downloadUrl": "",
       "sha256": "cb5ed197e53a0618dfec99b7c015144de50ef4fbcc4f3cae6833dc002bb05b67",
       "size": 5375
     },
@@ -465,7 +467,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Rename All Layout Layers.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Rename All Layout Layers.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Rename%20All%20Layout%20Layers.vba",
+      "downloadUrl": "",
       "sha256": "20f60065512361ab83d768a25a4e4464f0cb9e0c6bd975707da9fbd7683339f2",
       "size": 2992
     },
@@ -481,7 +483,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Rename Layers with Unique ID.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Rename Layers with Unique ID.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Rename%20Layers%20with%20Unique%20ID.vba",
+      "downloadUrl": "",
       "sha256": "3c1304daeaf61debb55a1bae81e73c8b0caecf56f4b3f9779b57476a60e3d3ad",
       "size": 3126
     },
@@ -497,7 +499,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select All Groups.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select All Groups.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20All%20Groups.vba",
+      "downloadUrl": "",
       "sha256": "fd92b8359ae181377c8338ba4641f0f12345f4babcaeb52e3c5cc361004e5fd2",
       "size": 2237
     },
@@ -513,7 +515,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select All Lines.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select All Lines.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20All%20Lines.vba",
+      "downloadUrl": "",
       "sha256": "398c3b40d853815d655df0560ca4296c5f40e7c3b7b64af903114bcba56d38b9",
       "size": 1912
     },
@@ -529,7 +531,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select All Text.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select All Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20All%20Text.vba",
+      "downloadUrl": "",
       "sha256": "9ca43edba942808f5ca048bf06f0dc5b586fd802322ff62871fdbb126436fd8b",
       "size": 2438
     },
@@ -545,7 +547,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select Same Color.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select Same Color.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20Same%20Color.vba",
+      "downloadUrl": "",
       "sha256": "04e9c9c203c56c2d8b5692e9ccbe86d38cb21b8e972f53b3ecfa87a89bb5f4d9",
       "size": 3151
     },
@@ -561,7 +563,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select Same Font and Size.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select Same Font and Size.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20Same%20Font%20and%20Size.vba",
+      "downloadUrl": "",
       "sha256": "8111b2118138630033b11ae1e1f3b3438e672f2cb86572ab7dfaf275667f4df6",
       "size": 2947
     },
@@ -577,7 +579,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select Same Height.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select Same Height.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20Same%20Height.vba",
+      "downloadUrl": "",
       "sha256": "ec5588996cb1c108c12d1f03e5955777751adc330185e389281e457f518c23b9",
       "size": 3278
     },
@@ -593,7 +595,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select Same Line Weight.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select Same Line Weight.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20Same%20Line%20Weight.vba",
+      "downloadUrl": "",
       "sha256": "0b4233d103bea9dabb113f950fff3d1c82a1cad6066f582da10b840d85bf698b",
       "size": 2799
     },
@@ -609,7 +611,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select Same Type.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select Same Type.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20Same%20Type.vba",
+      "downloadUrl": "",
       "sha256": "bb9aee08fc3470a528159972c73ad3b7044e5177dc814001cd6b99aa46769819",
       "size": 3303
     },
@@ -625,7 +627,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Select Same Width.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Select Same Width.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Select%20Same%20Width.vba",
+      "downloadUrl": "",
       "sha256": "45d82cb1428745e6ababaff25dddf1dec4048f4a2bc2a767e23c876097999ff3",
       "size": 3284
     },
@@ -641,7 +643,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Trim Edges.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Trim Edges.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Trim%20Edges.vba",
+      "downloadUrl": "",
       "sha256": "5eb0c898b420171a0e93ee29284373752a0f7548705ff401fa9a108eee6da8fc",
       "size": 7725
     },
@@ -657,7 +659,7 @@
       "version": "1.0.0",
       "relativePath": "02_Selection_and_Layers/Ungroup Keep Style.vba",
       "remotePath": "en-US/02_Selection_and_Layers/Ungroup Keep Style.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/02_Selection_and_Layers/Ungroup%20Keep%20Style.vba",
+      "downloadUrl": "",
       "sha256": "c83aa164c91f5777b29ee26f5ebec6745d51d7b601b1dd2516e5ae942a66ff89",
       "size": 6925
     },
@@ -673,7 +675,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Add Shape to Animated Group.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Add Shape to Animated Group.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Add%20Shape%20to%20Animated%20Group.vba",
+      "downloadUrl": "",
       "sha256": "9e08d7b43f8267ab1351c90428dc3abf71627bea26afb6a4961a19ee99e534e4",
       "size": 3753
     },
@@ -689,7 +691,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Batch Combine Shapes.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Batch Combine Shapes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Batch%20Combine%20Shapes.vba",
+      "downloadUrl": "",
       "sha256": "ea9168f4cc651d569f0234847262449c2763e7aff77109bc9c84103ce433f44d",
       "size": 4640
     },
@@ -705,7 +707,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Batch Fragment Shapes.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Batch Fragment Shapes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Batch%20Fragment%20Shapes.vba",
+      "downloadUrl": "",
       "sha256": "36c136b8924529e4d0d663bc6dcd5294cca6b9c12cb2f3e3c3f98081863d4575",
       "size": 5087
     },
@@ -721,7 +723,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Batch Intersect Shapes.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Batch Intersect Shapes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Batch%20Intersect%20Shapes.vba",
+      "downloadUrl": "",
       "sha256": "fe3b443102e809466b87b3ddb6136c4f33e9d937f95b5efefddf734ade9111c4",
       "size": 7020
     },
@@ -737,7 +739,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Batch Subtract Shapes.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Batch Subtract Shapes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Batch%20Subtract%20Shapes.vba",
+      "downloadUrl": "",
       "sha256": "1bb51c606e06e169ca924e34fac2ec5de754409b16fcaa324a8ec63fcf78e2b0",
       "size": 5896
     },
@@ -753,7 +755,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Batch Union Shapes.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Batch Union Shapes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Batch%20Union%20Shapes.vba",
+      "downloadUrl": "",
       "sha256": "ac7e1c9377414964ac3e7066fbee802212d9c049968c9b2ea4f79b2aba8bad0e",
       "size": 5954
     },
@@ -769,7 +771,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Group by Center.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Group by Center.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Group%20by%20Center.vba",
+      "downloadUrl": "",
       "sha256": "5ec125fcee77374c99fb5b705e0b26db8228482dedf8580d52653a9b9de2fc5b",
       "size": 5793
     },
@@ -785,7 +787,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Group by Proximity.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Group by Proximity.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Group%20by%20Proximity.vba",
+      "downloadUrl": "",
       "sha256": "78783372f68895802f806b51ab561bdb2a3c304b525c577b16861a76acbf16eb",
       "size": 6919
     },
@@ -801,7 +803,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Ungroup All Shapes on Slide.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Ungroup All Shapes on Slide.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Ungroup%20All%20Shapes%20on%20Slide.vba",
+      "downloadUrl": "",
       "sha256": "7deb86b6a3725824987c7669e1cb20b4152a014f863930ada5720febc7b3e98d",
       "size": 1204
     },
@@ -817,7 +819,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Ungroup Animated Group.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Ungroup Animated Group.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Ungroup%20Animated%20Group.vba",
+      "downloadUrl": "",
       "sha256": "f71e6bfa7216c6771e5f105c5fa6a2ca9bdf7dc939942967e5cb1f812df53095",
       "size": 2261
     },
@@ -833,7 +835,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Ungroup Selected.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Ungroup Selected.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Ungroup%20Selected.vba",
+      "downloadUrl": "",
       "sha256": "7797baf70088e4e6e56bf01ce647fbe95e39f8c6b60c1b44d2e48588972773e4",
       "size": 2656
     },
@@ -849,7 +851,7 @@
       "version": "1.0.0",
       "relativePath": "03_Group_and_Boolean/Ungroup Slide.vba",
       "remotePath": "en-US/03_Group_and_Boolean/Ungroup Slide.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/03_Group_and_Boolean/Ungroup%20Slide.vba",
+      "downloadUrl": "",
       "sha256": "97c8c215fad713663f1824e8419414d6edab9aea300cb04c7e1c84f875ff9466",
       "size": 2244
     },
@@ -865,7 +867,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/3D Layer Stack.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/3D Layer Stack.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/3D%20Layer%20Stack.vba",
+      "downloadUrl": "",
       "sha256": "b95661c306a073c99ed4c50b11059c42350999529941fa5bce9ae51807b679f9",
       "size": 5873
     },
@@ -881,7 +883,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/3D Mirror.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/3D Mirror.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/3D%20Mirror.vba",
+      "downloadUrl": "",
       "sha256": "bc26620265853403e27eac74a1e401124d827c3e09ec79fd47d49f4373d0f5fe",
       "size": 4233
     },
@@ -897,7 +899,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Connect Shapes with Line.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Connect Shapes with Line.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Connect%20Shapes%20with%20Line.vba",
+      "downloadUrl": "",
       "sha256": "0c26c77372eb2012d49ec67d2841836bc8a4dc8c60d48fcc6a8831af5f570a6f",
       "size": 2597
     },
@@ -913,7 +915,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Convert Table to Shapes.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Convert Table to Shapes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Convert%20Table%20to%20Shapes.vba",
+      "downloadUrl": "",
       "sha256": "ec4f397ce27ac96cf533d4f94859876820bb3dcbf5e3d1daa8a2e0160ad3c4cd",
       "size": 8871
     },
@@ -929,7 +931,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Convert to Freeform Shape.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Convert to Freeform Shape.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Convert%20to%20Freeform%20Shape.vba",
+      "downloadUrl": "",
       "sha256": "7371eb2e29c22d235b21a61c80e96f6178df12669db301c6a19ffaafac0ef9d4",
       "size": 2357
     },
@@ -945,7 +947,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Create Shape from Points.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Create Shape from Points.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Create%20Shape%20from%20Points.vba",
+      "downloadUrl": "",
       "sha256": "02eb146e9b4e865e12d616c631c4f445aafd13e50fe1782ef804381377160b99",
       "size": 2681
     },
@@ -961,7 +963,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Curve to Straight Line.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Curve to Straight Line.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Curve%20to%20Straight%20Line.vba",
+      "downloadUrl": "",
       "sha256": "0f29c19b192fd4e14ba2703647cbd9d33615e7f96c9cdd34bdf5d495010bb96b",
       "size": 2818
     },
@@ -977,7 +979,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Flip Horizontal.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Flip Horizontal.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Flip%20Horizontal.vba",
+      "downloadUrl": "",
       "sha256": "e4fe7ef9bd1d02c0b5ed0845a9b854ff45f87061846ed3288a07cb55662204a2",
       "size": 3590
     },
@@ -993,7 +995,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Frosted Glass Effect.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Frosted Glass Effect.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Frosted%20Glass%20Effect.vba",
+      "downloadUrl": "",
       "sha256": "4d39f205181783a20590fbbe377078640fae19f23c76fe6d9e5eb2e930a2ceac",
       "size": 11336
     },
@@ -1009,7 +1011,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Incremental Size.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Incremental Size.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Incremental%20Size.vba",
+      "downloadUrl": "",
       "sha256": "95e514fcd4cdb507c56004fb4475b033b138e5de59747d1ca4dbd4d1b18eeb8d",
       "size": 5288
     },
@@ -1025,7 +1027,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Invert Shape and Text Colors.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Invert Shape and Text Colors.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Invert%20Shape%20and%20Text%20Colors.vba",
+      "downloadUrl": "",
       "sha256": "109d472b7f0a3e65ca9864c88c272a656b2f4fa1a06f0d946736c70d26e68a70",
       "size": 2177
     },
@@ -1041,7 +1043,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Paste SVG.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Paste SVG.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Paste%20SVG.vba",
+      "downloadUrl": "",
       "sha256": "d26bda9ce63e7d09fd6418ea564aaf4d1d85f7cc563fc61bc27e50f617bac04c",
       "size": 6774
     },
@@ -1057,7 +1059,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Separate Shape and Text.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Separate Shape and Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Separate%20Shape%20and%20Text.vba",
+      "downloadUrl": "",
       "sha256": "b71c33cadddb4725bbe7113db8b5504c7742aab45b543e813fb43d7700bcea19",
       "size": 2524
     },
@@ -1073,7 +1075,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Straighten Rotation.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Straighten Rotation.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Straighten%20Rotation.vba",
+      "downloadUrl": "",
       "sha256": "4e0d9ce1555eb54040ff5471ca435c29fe962af818f04f7fdf97ca175d65bfcc",
       "size": 3579
     },
@@ -1089,7 +1091,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Straighten Vertices.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Straighten Vertices.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Straighten%20Vertices.vba",
+      "downloadUrl": "",
       "sha256": "484b18059300e2c1c25e610aa5f4f29726a438026b3920ae1912ad666c7b054d",
       "size": 3562
     },
@@ -1105,7 +1107,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Sync Selected Vertices.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Sync Selected Vertices.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Sync%20Selected%20Vertices.vba",
+      "downloadUrl": "",
       "sha256": "7b58106e121e1914f7797c5379e951ae9d3bfa15a5ff40f73bc54affe9a8562e",
       "size": 2661
     },
@@ -1121,7 +1123,7 @@
       "version": "1.0.0",
       "relativePath": "04_Shapes_and_Vertices/Sync Vertices.vba",
       "remotePath": "en-US/04_Shapes_and_Vertices/Sync Vertices.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/04_Shapes_and_Vertices/Sync%20Vertices.vba",
+      "downloadUrl": "",
       "sha256": "ea5e3446e738d7b1c97bdac4231c571e1316827713a125f102324eadd4c5b8a8",
       "size": 2601
     },
@@ -1137,7 +1139,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Append to Slide Notes.vba",
       "remotePath": "en-US/05_Text_and_Typography/Append to Slide Notes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Append%20to%20Slide%20Notes.vba",
+      "downloadUrl": "",
       "sha256": "8c09b64b0876e9f820ca17a00d4da032c1800b466f7cc8fffb645a110f1202a7",
       "size": 1859
     },
@@ -1153,7 +1155,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Batch Edit Text.vba",
       "remotePath": "en-US/05_Text_and_Typography/Batch Edit Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Batch%20Edit%20Text.vba",
+      "downloadUrl": "",
       "sha256": "ca545a1aecd9c1eaabb0b373edefeaccb3e14a22769b9b361c7d262db0e4ddf7",
       "size": 2885
     },
@@ -1169,7 +1171,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Batch Replace Text.vba",
       "remotePath": "en-US/05_Text_and_Typography/Batch Replace Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Batch%20Replace%20Text.vba",
+      "downloadUrl": "",
       "sha256": "86ede740a035effbdc4c701d833525cb416a85389f2174a63dde01e991fa6400",
       "size": 3533
     },
@@ -1185,7 +1187,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Custom Line Spacing.vba",
       "remotePath": "en-US/05_Text_and_Typography/Custom Line Spacing.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Custom%20Line%20Spacing.vba",
+      "downloadUrl": "",
       "sha256": "0787125ed98362da27ee9ec753056d1b81e31187678327b49dc94ff1aa80ec3e",
       "size": 5073
     },
@@ -1201,7 +1203,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Detect Orphan Characters.vba",
       "remotePath": "en-US/05_Text_and_Typography/Detect Orphan Characters.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Detect%20Orphan%20Characters.vba",
+      "downloadUrl": "",
       "sha256": "ccea6a317ad9aeefa2053151aadb7b0046eb672438d36d08386d0ce8bcc02245",
       "size": 2253
     },
@@ -1217,7 +1219,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Extract PPT Text.vba",
       "remotePath": "en-US/05_Text_and_Typography/Extract PPT Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Extract%20PPT%20Text.vba",
+      "downloadUrl": "",
       "sha256": "c71dcd645722acfba8022b11306b16c1d0a7530d4182568477f2b1b8f2c9a9f5",
       "size": 6276
     },
@@ -1233,7 +1235,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Break by Symbol.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Break by Symbol.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Break%20by%20Symbol.vba",
+      "downloadUrl": "",
       "sha256": "0c29ed69018c3f286e42ad51534523abfbbf35a46dd80d42c02a4cb0ea11cbce",
       "size": 2832
     },
@@ -1249,7 +1251,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Spacing 1.0x.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Spacing 1.0x.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Spacing%201.0x.vba",
+      "downloadUrl": "",
       "sha256": "7f9c7d997494af0a3eedf911ea6cdb201a3221bd1bde5f292cb59967b52776fe",
       "size": 5008
     },
@@ -1265,7 +1267,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Spacing 1.1x.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Spacing 1.1x.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Spacing%201.1x.vba",
+      "downloadUrl": "",
       "sha256": "b418b825c9a848aaecaeca67fb0cb378de5f6ee8b97b4be776051c8f4c01f538",
       "size": 5008
     },
@@ -1281,7 +1283,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Spacing 1.2x.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Spacing 1.2x.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Spacing%201.2x.vba",
+      "downloadUrl": "",
       "sha256": "0921b7c8e044eb1009b43a42996263473fbc0de66f74fdc185f901068b4bae14",
       "size": 5008
     },
@@ -1297,7 +1299,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Spacing 1.3x.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Spacing 1.3x.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Spacing%201.3x.vba",
+      "downloadUrl": "",
       "sha256": "e583a63225d8314102d2647fd6e6fac133734fde90a504053f6b1c8c8505443f",
       "size": 5008
     },
@@ -1313,7 +1315,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Spacing 1.4x.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Spacing 1.4x.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Spacing%201.4x.vba",
+      "downloadUrl": "",
       "sha256": "b019f00799d6101462703795be34bdc3730204a7bb56a0baf2dfcf3325cedf37",
       "size": 5008
     },
@@ -1329,7 +1331,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Spacing 1.5x.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Spacing 1.5x.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Spacing%201.5x.vba",
+      "downloadUrl": "",
       "sha256": "0476827d9116a16c1f4961ca0104c170c7e516f08f68a63b043e17676b971e38",
       "size": 5008
     },
@@ -1345,7 +1347,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Spacing 2.0x.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Spacing 2.0x.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Spacing%202.0x.vba",
+      "downloadUrl": "",
       "sha256": "4fad3f66af75c93ef220ad24d5b395fa3a087a8498d369f7f3e4d124b40bd2f5",
       "size": 5008
     },
@@ -1361,7 +1363,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Line Spacing 3.0x.vba",
       "remotePath": "en-US/05_Text_and_Typography/Line Spacing 3.0x.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Line%20Spacing%203.0x.vba",
+      "downloadUrl": "",
       "sha256": "4e2da5fe940ae47c81268aa8ea0e80da4b98417e2b30006aeb080ec0fde5781c",
       "size": 5008
     },
@@ -1377,7 +1379,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Merge Text.vba",
       "remotePath": "en-US/05_Text_and_Typography/Merge Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Merge%20Text.vba",
+      "downloadUrl": "",
       "sha256": "812679fc8b8461cc68ec79a54514e1e199062d5feaf7648af504a73f31e19296",
       "size": 5024
     },
@@ -1393,7 +1395,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Remove Blank Lines.vba",
       "remotePath": "en-US/05_Text_and_Typography/Remove Blank Lines.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Remove%20Blank%20Lines.vba",
+      "downloadUrl": "",
       "sha256": "b25f52abcf5dbe8bbdbf8d953b5a322916b2fed2bc90c8fb51ac40667ab40207",
       "size": 3696
     },
@@ -1409,7 +1411,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Remove Spaces.vba",
       "remotePath": "en-US/05_Text_and_Typography/Remove Spaces.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Remove%20Spaces.vba",
+      "downloadUrl": "",
       "sha256": "ab567c110a11352bee68258a56f6c355b82106f9cb8dd6c1923eb85f3510b44c",
       "size": 3715
     },
@@ -1425,7 +1427,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Reset Default Text Margins.vba",
       "remotePath": "en-US/05_Text_and_Typography/Reset Default Text Margins.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Reset%20Default%20Text%20Margins.vba",
+      "downloadUrl": "",
       "sha256": "ddbed9c30f525e2810706fa40d3943df41be1f2ad75550566b1b71780727a6c8",
       "size": 3794
     },
@@ -1441,7 +1443,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Reset Line Spacing to Zero.vba",
       "remotePath": "en-US/05_Text_and_Typography/Reset Line Spacing to Zero.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Reset%20Line%20Spacing%20to%20Zero.vba",
+      "downloadUrl": "",
       "sha256": "7f55b4941045c4679333006f77680f1e31d8069d53c01e4cf41dd471c9464ece",
       "size": 5020
     },
@@ -1457,7 +1459,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Reset Text Box.vba",
       "remotePath": "en-US/05_Text_and_Typography/Reset Text Box.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Reset%20Text%20Box.vba",
+      "downloadUrl": "",
       "sha256": "c99b63d4f0fe87eb7534cb51bd7adc18a093655e184998808d063331c46df91a",
       "size": 6803
     },
@@ -1473,7 +1475,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Restore Text.vba",
       "remotePath": "en-US/05_Text_and_Typography/Restore Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Restore%20Text.vba",
+      "downloadUrl": "",
       "sha256": "03a3e31214fb3577bf4170b51138d21969fabc5f54496af9b8d61c5aba7270b4",
       "size": 6514
     },
@@ -1489,7 +1491,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Sequential Numbering.vba",
       "remotePath": "en-US/05_Text_and_Typography/Sequential Numbering.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Sequential%20Numbering.vba",
+      "downloadUrl": "",
       "sha256": "44292fa180550042255d9c1ffc76389060256743a6682b87da380c61830ca526",
       "size": 4131
     },
@@ -1505,7 +1507,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Split into Characters.vba",
       "remotePath": "en-US/05_Text_and_Typography/Split into Characters.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Split%20into%20Characters.vba",
+      "downloadUrl": "",
       "sha256": "0c3dd6e1d035b6e5296abec0dd4667258da6775f9e9a50b4c01c9f7f9280944f",
       "size": 14663
     },
@@ -1521,7 +1523,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Split into Lines.vba",
       "remotePath": "en-US/05_Text_and_Typography/Split into Lines.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Split%20into%20Lines.vba",
+      "downloadUrl": "",
       "sha256": "2859b3568ba5f3f3bbc50e83c24a63dec7a56a8edf5e1d3d576a95e402e4384b",
       "size": 14896
     },
@@ -1537,7 +1539,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Split into Paragraphs.vba",
       "remotePath": "en-US/05_Text_and_Typography/Split into Paragraphs.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Split%20into%20Paragraphs.vba",
+      "downloadUrl": "",
       "sha256": "c06630fbce71b96028ed8f8a381787ac45005aec908c08bc1876bc67483a26cc",
       "size": 15111
     },
@@ -1553,7 +1555,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Split Text by Delimiter.vba",
       "remotePath": "en-US/05_Text_and_Typography/Split Text by Delimiter.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Split%20Text%20by%20Delimiter.vba",
+      "downloadUrl": "",
       "sha256": "b53f9cfbbe8508ee3b2bfe8d8a3a95b3d6434a7e56f3b6797374a4bb38d47f44",
       "size": 3596
     },
@@ -1569,7 +1571,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Swap Text.vba",
       "remotePath": "en-US/05_Text_and_Typography/Swap Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Swap%20Text.vba",
+      "downloadUrl": "",
       "sha256": "53b1e1da50cd8ad376de33d6b858a093cc16ae3446c5ba848bd596d0b38f2256",
       "size": 2575
     },
@@ -1585,7 +1587,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Text Indent.vba",
       "remotePath": "en-US/05_Text_and_Typography/Text Indent.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Text%20Indent.vba",
+      "downloadUrl": "",
       "sha256": "6119689c5335e7d0266d9e59a7ed7d56a0259cf968c341cf1a59f1dd145e69b7",
       "size": 3087
     },
@@ -1601,7 +1603,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Toggle Word Wrap.vba",
       "remotePath": "en-US/05_Text_and_Typography/Toggle Word Wrap.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Toggle%20Word%20Wrap.vba",
+      "downloadUrl": "",
       "sha256": "2ec8a12409f0a32c6e810b36ea7ae95392ae62f93f47dee59a962089459c8a84",
       "size": 4692
     },
@@ -1617,7 +1619,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Variable Text.vba",
       "remotePath": "en-US/05_Text_and_Typography/Variable Text.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Variable%20Text.vba",
+      "downloadUrl": "",
       "sha256": "486c754c434d371d928c32a6aa97c61db224e35e0b2c6a0b0c627681f26472c9",
       "size": 20181
     },
@@ -1633,7 +1635,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Vectorize Characters.vba",
       "remotePath": "en-US/05_Text_and_Typography/Vectorize Characters.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Vectorize%20Characters.vba",
+      "downloadUrl": "",
       "sha256": "0045a0c9d282580ceb971eaa7f883c88b3f867835f7ef949f96a2a7f8013552b",
       "size": 9559
     },
@@ -1649,7 +1651,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Vectorize Paragraphs.vba",
       "remotePath": "en-US/05_Text_and_Typography/Vectorize Paragraphs.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Vectorize%20Paragraphs.vba",
+      "downloadUrl": "",
       "sha256": "b4bd5fa844210c5d6f395e62e34f2ef6d4b7233639f1cd7875333138e76f9de9",
       "size": 23845
     },
@@ -1665,7 +1667,7 @@
       "version": "1.0.0",
       "relativePath": "05_Text_and_Typography/Zero Text Margins.vba",
       "remotePath": "en-US/05_Text_and_Typography/Zero Text Margins.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/05_Text_and_Typography/Zero%20Text%20Margins.vba",
+      "downloadUrl": "",
       "sha256": "e3bf536b91879126aaf7fd834f7e2aa38b436f81f3ab790e97568e59a904c14d",
       "size": 3786
     },
@@ -1681,7 +1683,7 @@
       "version": "1.0.0",
       "relativePath": "06_Fonts/Apply Theme Body Font.vba",
       "remotePath": "en-US/06_Fonts/Apply Theme Body Font.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/06_Fonts/Apply%20Theme%20Body%20Font.vba",
+      "downloadUrl": "",
       "sha256": "2ce87aeb87011523f44088ac7f26dfb57f17ce63e65a0f99792fe6e8f7af2a89",
       "size": 7501
     },
@@ -1697,7 +1699,7 @@
       "version": "1.0.0",
       "relativePath": "06_Fonts/Apply Theme Heading Font.vba",
       "remotePath": "en-US/06_Fonts/Apply Theme Heading Font.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/06_Fonts/Apply%20Theme%20Heading%20Font.vba",
+      "downloadUrl": "",
       "sha256": "0cc30025cc049f789d726f4a62d1b20ebed58f9876a3bea125250a9bcb873b5f",
       "size": 6255
     },
@@ -1713,7 +1715,7 @@
       "version": "1.0.0",
       "relativePath": "06_Fonts/Decrease Font Size.vba",
       "remotePath": "en-US/06_Fonts/Decrease Font Size.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/06_Fonts/Decrease%20Font%20Size.vba",
+      "downloadUrl": "",
       "sha256": "fd4faacf69adaa26728cc12fd81a768344102e0bd5a73ba9611f391f89e3fb3f",
       "size": 5069
     },
@@ -1729,7 +1731,7 @@
       "version": "1.0.0",
       "relativePath": "06_Fonts/Increase Font Size.vba",
       "remotePath": "en-US/06_Fonts/Increase Font Size.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/06_Fonts/Increase%20Font%20Size.vba",
+      "downloadUrl": "",
       "sha256": "ab41b812f3a2b31ec134eda0f08032fc5bbfcecc8fc693ba237079d6d213301f",
       "size": 5162
     },
@@ -1745,7 +1747,7 @@
       "version": "1.0.0",
       "relativePath": "06_Fonts/List Fonts to Notes.vba",
       "remotePath": "en-US/06_Fonts/List Fonts to Notes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/06_Fonts/List%20Fonts%20to%20Notes.vba",
+      "downloadUrl": "",
       "sha256": "6387bed67ab4f71acd5ee1984cc7bf5d7deb0bdd29bb63612bf0ef8f78a8bc0c",
       "size": 9286
     },
@@ -1761,7 +1763,7 @@
       "version": "1.0.0",
       "relativePath": "06_Fonts/Split Chinese Radicals.vba",
       "remotePath": "en-US/06_Fonts/Split Chinese Radicals.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/06_Fonts/Split%20Chinese%20Radicals.vba",
+      "downloadUrl": "",
       "sha256": "eb659730fe203bc568e4633d1ec8b8c456cd8ed71c3252a1ad4193671a2cccb4",
       "size": 5897
     },
@@ -1777,7 +1779,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Batch Fill Images.vba",
       "remotePath": "en-US/07_Images/Batch Fill Images.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Batch%20Fill%20Images.vba",
+      "downloadUrl": "",
       "sha256": "95b3464fa92f32ccdaa9aae5a910a54e280dc4f2cbf9315a15513f3aaf8d7e12",
       "size": 7127
     },
@@ -1793,7 +1795,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Complete Image Bounds.vba",
       "remotePath": "en-US/07_Images/Complete Image Bounds.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Complete%20Image%20Bounds.vba",
+      "downloadUrl": "",
       "sha256": "b31a1141c30420f18e0681361548bb8a9382e9efe1ded79c0505cb11c624b3eb",
       "size": 8586
     },
@@ -1809,7 +1811,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Convert Image to Shape Fill.vba",
       "remotePath": "en-US/07_Images/Convert Image to Shape Fill.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Convert%20Image%20to%20Shape%20Fill.vba",
+      "downloadUrl": "",
       "sha256": "379165e22f571c29a230e275c928a89caa762cb57a8588ee2b1cc66ae7b135f0",
       "size": 3142
     },
@@ -1825,7 +1827,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Convert to Image in Place.vba",
       "remotePath": "en-US/07_Images/Convert to Image in Place.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Convert%20to%20Image%20in%20Place.vba",
+      "downloadUrl": "",
       "sha256": "d26a4a57c74d469f928b5784a25f58bf8ad9d871c98406c20106034a4e6ece24",
       "size": 14481
     },
@@ -1841,7 +1843,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Fill Multiple Images.vba",
       "remotePath": "en-US/07_Images/Fill Multiple Images.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Fill%20Multiple%20Images.vba",
+      "downloadUrl": "",
       "sha256": "addd77172725ddc0768a39a325ec0b8367533d8cb7740bdb29758d6fa6c6f03b",
       "size": 3326
     },
@@ -1857,7 +1859,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Fill with Last Selected Image.vba",
       "remotePath": "en-US/07_Images/Fill with Last Selected Image.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Fill%20with%20Last%20Selected%20Image.vba",
+      "downloadUrl": "",
       "sha256": "848586080ec8e1c78ba88cd5887d211ba188ea7e1e6b2b47931dd1f116b0c310",
       "size": 3047
     },
@@ -1873,7 +1875,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Fit Multiple Images.vba",
       "remotePath": "en-US/07_Images/Fit Multiple Images.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Fit%20Multiple%20Images.vba",
+      "downloadUrl": "",
       "sha256": "951b539e5f1f97ba828c381e355c2ab7eedf7fdb6237f5c8403792145b31143c",
       "size": 3409
     },
@@ -1889,7 +1891,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Replace Image.vba",
       "remotePath": "en-US/07_Images/Replace Image.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Replace%20Image.vba",
+      "downloadUrl": "",
       "sha256": "86352ddf5fadd82724a4884bb4a6acd20ff0c90b1828bc568a14105869221af2",
       "size": 6756
     },
@@ -1905,7 +1907,7 @@
       "version": "1.0.0",
       "relativePath": "07_Images/Unify Image Crop.vba",
       "remotePath": "en-US/07_Images/Unify Image Crop.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/07_Images/Unify%20Image%20Crop.vba",
+      "downloadUrl": "",
       "sha256": "d21b3072ce2e782ebce7b7d655a96ed88623480fc0c3e7dfeeeda08640a7ce1f",
       "size": 6101
     },
@@ -1921,7 +1923,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Add to Recent Colors.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Add to Recent Colors.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Add%20to%20Recent%20Colors.vba",
+      "downloadUrl": "",
       "sha256": "1a5f49117ca50473783a28b5362afd698b32b2dc09ebd0711762a15477af5652",
       "size": 3016
     },
@@ -1937,7 +1939,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Clear Recent Colors.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Clear Recent Colors.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Clear%20Recent%20Colors.vba",
+      "downloadUrl": "",
       "sha256": "20bf6cd66688656ff3af4d5c9daf623c4c2c597bf0bd2d9ded3925a1f17da233",
       "size": 2155
     },
@@ -1953,7 +1955,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Extract Gradient Swatches.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Extract Gradient Swatches.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Extract%20Gradient%20Swatches.vba",
+      "downloadUrl": "",
       "sha256": "0cc96b06958d13c67233e3d453af8d7c9d632f0bf5f920e043c93eeaf84a2010",
       "size": 3377
     },
@@ -1969,7 +1971,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Paste Component.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Paste Component.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Paste%20Component.vba",
+      "downloadUrl": "",
       "sha256": "5da740efc85d6338f16be5042d542e7df16f744a66f12a0ae102f4cfa7ae24f2",
       "size": 10553
     },
@@ -1985,7 +1987,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Random Color.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Random Color.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Random%20Color.vba",
+      "downloadUrl": "",
       "sha256": "89f7853f134b85237a04b0b1a2c4870480ade9c11cc0444ee00f1a4261af5478",
       "size": 5504
     },
@@ -2001,7 +2003,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Swap Fill and Line Color.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Swap Fill and Line Color.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Swap%20Fill%20and%20Line%20Color.vba",
+      "downloadUrl": "",
       "sha256": "4907dd42d9631e4e99a8203edb9ff2f823aab7ad69dbae5be6634e233ba362a7",
       "size": 4032
     },
@@ -2017,7 +2019,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Aspect Ratio 16x9.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Aspect Ratio 16x9.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Aspect%20Ratio%2016x9.vba",
+      "downloadUrl": "",
       "sha256": "9cf32bfa69d6180437190876c0774b4e8cecfdf530aef38b824fc480faa10f94",
       "size": 8939
     },
@@ -2033,7 +2035,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Aspect Ratio 1x1.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Aspect Ratio 1x1.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Aspect%20Ratio%201x1.vba",
+      "downloadUrl": "",
       "sha256": "ae738dd42c9f8e370e4de9a4647fa204a9b77311de46fe9b1caf260ec0957f62",
       "size": 8934
     },
@@ -2049,7 +2051,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Aspect Ratio 4x3.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Aspect Ratio 4x3.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Aspect%20Ratio%204x3.vba",
+      "downloadUrl": "",
       "sha256": "c67387eb22625eff3781daa40843f636b1cfa663ab00b2f59d43f0ef0049ab15",
       "size": 8934
     },
@@ -2065,7 +2067,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Aspect Ratio 9x16.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Aspect Ratio 9x16.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Aspect%20Ratio%209x16.vba",
+      "downloadUrl": "",
       "sha256": "ef7a66654453a339380b56e5e9e52935d98d4d983c4025956fd63f8148b1b1dc",
       "size": 8939
     },
@@ -2081,7 +2083,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Corner Radius.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Corner Radius.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Corner%20Radius.vba",
+      "downloadUrl": "",
       "sha256": "e3ba1f5b7ebddaa2e46dbe8ead822a78c0b0325850410427723fbd8d13b4b930",
       "size": 9024
     },
@@ -2097,7 +2099,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Gradient Fill.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Gradient Fill.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Gradient%20Fill.vba",
+      "downloadUrl": "",
       "sha256": "a1dad19200c0b720aa9002fff01407baf6798dd6e3118f27c1b9437f4790d0c5",
       "size": 12663
     },
@@ -2113,7 +2115,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Group Style.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Group Style.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Group%20Style.vba",
+      "downloadUrl": "",
       "sha256": "735ca93491c9894d037c095a8716cfe692432493ef3d041ec6aeedbfc8899b19",
       "size": 7042
     },
@@ -2129,7 +2131,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Height.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Height.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Height.vba",
+      "downloadUrl": "",
       "sha256": "b95137cfadd44272e72b725a7f1a390f542488e760e0a76dc053e03fc3e4d3bb",
       "size": 10385
     },
@@ -2145,7 +2147,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Rotation.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Rotation.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Rotation.vba",
+      "downloadUrl": "",
       "sha256": "85ad093f0a532d8197bdb101afda8c7c3fa84faf2934d5239e352c935fa9afad",
       "size": 10327
     },
@@ -2161,7 +2163,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Shape 3D Format.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Shape 3D Format.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Shape%203D%20Format.vba",
+      "downloadUrl": "",
       "sha256": "d4731bb6a6451a4e39d8c96e7fcf31d41b2a3b08a7539961e1bde51b84179594",
       "size": 28142
     },
@@ -2177,7 +2179,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Shape 3D Rotation.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Shape 3D Rotation.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Shape%203D%20Rotation.vba",
+      "downloadUrl": "",
       "sha256": "95056ed666ce5761cc0da2051429f7c5e059c610b2a296ddedcf9092d7340f3d",
       "size": 28498
     },
@@ -2193,7 +2195,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Shape Glow.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Shape Glow.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Shape%20Glow.vba",
+      "downloadUrl": "",
       "sha256": "95ea134387836a333856850e803c22150a1a997f47d5be7e791c42d627d23b04",
       "size": 27762
     },
@@ -2209,7 +2211,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Shape Reflection.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Shape Reflection.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Shape%20Reflection.vba",
+      "downloadUrl": "",
       "sha256": "6f83f0411475f6ab207dadd4e6a73cca2091e498d685ca1ec7f5b5f6d829e419",
       "size": 27941
     },
@@ -2225,7 +2227,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Shape Shadow.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Shape Shadow.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Shape%20Shadow.vba",
+      "downloadUrl": "",
       "sha256": "6fd3c45d276ed03c1b81837ae2bb4bd0e4f733c8a7feff8ae9f599519ed40efd",
       "size": 27742
     },
@@ -2241,7 +2243,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Shape Soft Edges.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Shape Soft Edges.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Shape%20Soft%20Edges.vba",
+      "downloadUrl": "",
       "sha256": "0ce69d0ee96b3dc01866bd98d771788a0af32dae3b75c9a92cbf7f4c2412d4c8",
       "size": 27799
     },
@@ -2257,7 +2259,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Size.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Size.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Size.vba",
+      "downloadUrl": "",
       "sha256": "e57b7522e18a48d590bbe1457ab1fa13469864149d92ca613b0f4bebecb66b33",
       "size": 9264
     },
@@ -2273,7 +2275,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Text 3D Format.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Text 3D Format.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Text%203D%20Format.vba",
+      "downloadUrl": "",
       "sha256": "058688cb8531df012c5edc366538f737c9da79546a4f59d147c4eec4446307aa",
       "size": 29154
     },
@@ -2289,7 +2291,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Text 3D Rotation.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Text 3D Rotation.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Text%203D%20Rotation.vba",
+      "downloadUrl": "",
       "sha256": "c48af5f620f27be99535826e835f653d07508f6c2ce9b4abfdb20c82f204a5b0",
       "size": 29159
     },
@@ -2305,7 +2307,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Text Glow.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Text Glow.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Text%20Glow.vba",
+      "downloadUrl": "",
       "sha256": "b7a14d6c0b845aa4bda7080d103e35d47de6e43e3b57f93a97815712443152b4",
       "size": 28885
     },
@@ -2321,7 +2323,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Text Reflection.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Text Reflection.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Text%20Reflection.vba",
+      "downloadUrl": "",
       "sha256": "b7af97cb5591d8989f1403d6c3984e69e2c3389d57ffc8c83c3966364c7ebfca",
       "size": 28930
     },
@@ -2337,7 +2339,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Text Shadow.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Text Shadow.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Text%20Shadow.vba",
+      "downloadUrl": "",
       "sha256": "4c1cbced695c0187fe7da5cef7c0e8d5fefe5163e824e41272513aa10b93fcad",
       "size": 28841
     },
@@ -2353,7 +2355,7 @@
       "version": "1.0.0",
       "relativePath": "08_Styles_and_Colors/Unify Width.vba",
       "remotePath": "en-US/08_Styles_and_Colors/Unify Width.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/08_Styles_and_Colors/Unify%20Width.vba",
+      "downloadUrl": "",
       "sha256": "dcb63eebec81b26337b354f64ac5e7d990cdb8c0d1c47be5ebcdefff31b51af2",
       "size": 10374
     },
@@ -2369,7 +2371,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Height.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Height.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Height.vba",
+      "downloadUrl": "",
       "sha256": "c0bacaadbaed91e2c539d39e3b2e870093d6782ffd9ae986a8d66b3ad000175c",
       "size": 10830
     },
@@ -2385,7 +2387,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Position Offset.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Position Offset.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Position%20Offset.vba",
+      "downloadUrl": "",
       "sha256": "aea7538d3671f7afcd0e63d4b7b93a78cf8fbe52b7ebaf6ab600468eebde66ef",
       "size": 9942
     },
@@ -2401,7 +2403,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Position.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Position.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Position.vba",
+      "downloadUrl": "",
       "sha256": "83cd206e563bb8a55cb5955935a338e37133a48946acda12b6374afc30dd2d5a",
       "size": 16530
     },
@@ -2417,7 +2419,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Rotation.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Rotation.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Rotation.vba",
+      "downloadUrl": "",
       "sha256": "4ace62d017ca120ebfb28cc52669d935987f615c10c6e879d7a2f824368f1c8f",
       "size": 6119
     },
@@ -2433,7 +2435,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Scale.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Scale.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Scale.vba",
+      "downloadUrl": "",
       "sha256": "6c843eababc580366f34e90d382dec03705a1f2e946f76733655419bfa238bef",
       "size": 9721
     },
@@ -2449,7 +2451,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Shape Fill Color.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Shape Fill Color.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Shape%20Fill%20Color.vba",
+      "downloadUrl": "",
       "sha256": "74cbe7c56bf64e261469ed6987ef7ed337eaae62f2e9f20c9b90e0860f7f9f9c",
       "size": 10424
     },
@@ -2465,7 +2467,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Shape Outline Color.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Shape Outline Color.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Shape%20Outline%20Color.vba",
+      "downloadUrl": "",
       "sha256": "79ddcf4afdd32a696c104cdb2b9e6914e36096d5147647f17540beef7655e3c5",
       "size": 9919
     },
@@ -2481,7 +2483,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Size.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Size.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Size.vba",
+      "downloadUrl": "",
       "sha256": "e36279b801c42b37b8a96d577e99eae786f77825b242e865369c0e79580ad997",
       "size": 9866
     },
@@ -2497,7 +2499,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Text Fill Color.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Text Fill Color.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Text%20Fill%20Color.vba",
+      "downloadUrl": "",
       "sha256": "e53e701235866055fd76ab1e7fa2b893dcd38d929d5fd57e10c05ed0d2da6ac0",
       "size": 10426
     },
@@ -2513,7 +2515,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Text Outline Color.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Text Outline Color.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Text%20Outline%20Color.vba",
+      "downloadUrl": "",
       "sha256": "86f447fb3a5bf8a913d89a5d92d99c6b3e4500b55de663ad659b13ca2aed4507",
       "size": 10712
     },
@@ -2529,7 +2531,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Transparency.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Transparency.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Transparency.vba",
+      "downloadUrl": "",
       "sha256": "1b66e59ab3baf7b6ba32cf1bc923867c1e49c1e6ce8e7bbd2327bbfe00b35868",
       "size": 5151
     },
@@ -2545,7 +2547,7 @@
       "version": "1.0.0",
       "relativePath": "09_Random_Distribution/Random Width.vba",
       "remotePath": "en-US/09_Random_Distribution/Random Width.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/09_Random_Distribution/Random%20Width.vba",
+      "downloadUrl": "",
       "sha256": "8896401d8d9b404b4c5c4c974dc39c8a0105e4668eff9ac1c0f78b008807ee3e",
       "size": 10820
     },
@@ -2561,7 +2563,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Bottom Margin.vba",
       "remotePath": "en-US/10_Annotations/Annotate Bottom Margin.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Bottom%20Margin.vba",
+      "downloadUrl": "",
       "sha256": "89eb3a6cce0ff48f7c16c842ac1b8f8c9e04ac2cd29ea8c964d93361f417034f",
       "size": 7577
     },
@@ -2577,7 +2579,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Diameter.vba",
       "remotePath": "en-US/10_Annotations/Annotate Diameter.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Diameter.vba",
+      "downloadUrl": "",
       "sha256": "7f482404bbb41167556d7c858834ba065cab702fdd75ffbd0b7ed91bbb6d1159",
       "size": 6905
     },
@@ -2593,7 +2595,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Height.vba",
       "remotePath": "en-US/10_Annotations/Annotate Height.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Height.vba",
+      "downloadUrl": "",
       "sha256": "a1fea68ed3d836894c43dbf4cbfda941163334d7b7742158189432812ee06640",
       "size": 7764
     },
@@ -2609,7 +2611,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Left Margin.vba",
       "remotePath": "en-US/10_Annotations/Annotate Left Margin.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Left%20Margin.vba",
+      "downloadUrl": "",
       "sha256": "04ef659db863e745363723bfe61190a5cc3852af04cbcca5bff769b0452f6726",
       "size": 7578
     },
@@ -2625,7 +2627,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Radius.vba",
       "remotePath": "en-US/10_Annotations/Annotate Radius.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Radius.vba",
+      "downloadUrl": "",
       "sha256": "cd4deb18b1f8b7ff7fbb0cee37577f3aba46fcb0178d425ab63f6e89684739c7",
       "size": 6635
     },
@@ -2641,7 +2643,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate RGB Color.vba",
       "remotePath": "en-US/10_Annotations/Annotate RGB Color.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20RGB%20Color.vba",
+      "downloadUrl": "",
       "sha256": "e64f1da74a2f537667df97f6baa94e0553a0ce9621d97535fda06e779ca53183",
       "size": 5200
     },
@@ -2657,7 +2659,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Right Margin.vba",
       "remotePath": "en-US/10_Annotations/Annotate Right Margin.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Right%20Margin.vba",
+      "downloadUrl": "",
       "sha256": "914c4c831337167a4a4fc6ac54f06ddd0960cc4d915aff5a3af6067cd694b42c",
       "size": 7898
     },
@@ -2673,7 +2675,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Top Margin.vba",
       "remotePath": "en-US/10_Annotations/Annotate Top Margin.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Top%20Margin.vba",
+      "downloadUrl": "",
       "sha256": "5ec197cb22f3fb9d982929e585202030a944f8c5574e32cbe973dd913281e370",
       "size": 7555
     },
@@ -2689,7 +2691,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Width and Height.vba",
       "remotePath": "en-US/10_Annotations/Annotate Width and Height.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Width%20and%20Height.vba",
+      "downloadUrl": "",
       "sha256": "180722b7e477c668387e342e99dd1220a1a97777e41cd86aad1c1eae831cfb80",
       "size": 8472
     },
@@ -2705,7 +2707,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Annotate Width.vba",
       "remotePath": "en-US/10_Annotations/Annotate Width.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Annotate%20Width.vba",
+      "downloadUrl": "",
       "sha256": "3cb77a83f7b71a1dd7247501f963f9b88b6c5d96c5ba7061e458828e579e3ca4",
       "size": 7598
     },
@@ -2721,7 +2723,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Draw Circle by Diameter.vba",
       "remotePath": "en-US/10_Annotations/Draw Circle by Diameter.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Draw%20Circle%20by%20Diameter.vba",
+      "downloadUrl": "",
       "sha256": "20298bb28c0152db0bf40edfceea99ece90cd9d3580a10e8c632f986aeaea9d8",
       "size": 4527
     },
@@ -2737,7 +2739,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Show Group Center.vba",
       "remotePath": "en-US/10_Annotations/Show Group Center.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Show%20Group%20Center.vba",
+      "downloadUrl": "",
       "sha256": "a55ae8c74be81469afe0368cd16722db1eb20309810f981cfa88e8ebef991fe8",
       "size": 5848
     },
@@ -2753,7 +2755,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Show Shape Center.vba",
       "remotePath": "en-US/10_Annotations/Show Shape Center.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Show%20Shape%20Center.vba",
+      "downloadUrl": "",
       "sha256": "466d2d992777fad390418bebc4204829476790c45bc69da71c959e8f759fec8f",
       "size": 3500
     },
@@ -2769,7 +2771,7 @@
       "version": "1.0.0",
       "relativePath": "10_Annotations/Swap Arrow Ends.vba",
       "remotePath": "en-US/10_Annotations/Swap Arrow Ends.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/10_Annotations/Swap%20Arrow%20Ends.vba",
+      "downloadUrl": "",
       "sha256": "29a4088eb203db3c704b8a1d7d01e150553a48937cb4fe8322e6d1db2291164c",
       "size": 3358
     },
@@ -2785,7 +2787,7 @@
       "version": "1.0.0",
       "relativePath": "11_Animation/Shake Animation.vba",
       "remotePath": "en-US/11_Animation/Shake Animation.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/11_Animation/Shake%20Animation.vba",
+      "downloadUrl": "",
       "sha256": "443ca0f9dc808242fbc7187f2b2f9be7d7922fd971d2e9b13f5f4930d7eea7e3",
       "size": 5863
     },
@@ -2801,7 +2803,7 @@
       "version": "1.0.0",
       "relativePath": "11_Animation/Split Animation.vba",
       "remotePath": "en-US/11_Animation/Split Animation.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/11_Animation/Split%20Animation.vba",
+      "downloadUrl": "",
       "sha256": "82ae300fd92125aaab5cb8048b3ce81fe0949f4af2374a2c7251af015cf8de76",
       "size": 3203
     },
@@ -2817,7 +2819,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Bookmark Slide.vba",
       "remotePath": "en-US/12_Slides_and_Export/Bookmark Slide.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Bookmark%20Slide.vba",
+      "downloadUrl": "",
       "sha256": "ec7aee05a4ef6994fba0413b197be15592675d90fa5e04b1b88b00e7e975688e",
       "size": 6367
     },
@@ -2833,7 +2835,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Convert to Picture Placeholder.vba",
       "remotePath": "en-US/12_Slides_and_Export/Convert to Picture Placeholder.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Convert%20to%20Picture%20Placeholder.vba",
+      "downloadUrl": "",
       "sha256": "1a775f1ec69bca738237f8fede97182c7026e54c83c1ccb3e3c8ed68fc1a59e0",
       "size": 12441
     },
@@ -2849,7 +2851,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Convert to Text Placeholder.vba",
       "remotePath": "en-US/12_Slides_and_Export/Convert to Text Placeholder.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Convert%20to%20Text%20Placeholder.vba",
+      "downloadUrl": "",
       "sha256": "e5005fdbd189a11bfdad9f60ec6d4f4733ec8c581f7064db1a9f39b5eb9514f9",
       "size": 15477
     },
@@ -2865,7 +2867,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Copy to All Slides.vba",
       "remotePath": "en-US/12_Slides_and_Export/Copy to All Slides.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Copy%20to%20All%20Slides.vba",
+      "downloadUrl": "",
       "sha256": "eca7700dd4470b7e22eeaa0938c8f8aae267d6d9f6133b788d4ed6c077d16d6d",
       "size": 2660
     },
@@ -2881,7 +2883,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Delete Animations on Selected Slides.vba",
       "remotePath": "en-US/12_Slides_and_Export/Delete Animations on Selected Slides.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Delete%20Animations%20on%20Selected%20Slides.vba",
+      "downloadUrl": "",
       "sha256": "f934b82fedaf4135f360d99da0da881ae81d4bbdf8277751a4c4d2fa43c1458e",
       "size": 4865
     },
@@ -2897,7 +2899,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Delete Blank Slides.vba",
       "remotePath": "en-US/12_Slides_and_Export/Delete Blank Slides.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Delete%20Blank%20Slides.vba",
+      "downloadUrl": "",
       "sha256": "a117676b2afc935108c1db543ce3af3b28f326daa95d2fc302ffe989532d80da",
       "size": 1976
     },
@@ -2913,7 +2915,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Delete Hidden Layers.vba",
       "remotePath": "en-US/12_Slides_and_Export/Delete Hidden Layers.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Delete%20Hidden%20Layers.vba",
+      "downloadUrl": "",
       "sha256": "e11f5f980fe3bc413d09460b97d2e713257a5e3f13bf7b8d4b9ef2f26d82be32",
       "size": 4395
     },
@@ -2929,7 +2931,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Delete Notes on Selected Slides.vba",
       "remotePath": "en-US/12_Slides_and_Export/Delete Notes on Selected Slides.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Delete%20Notes%20on%20Selected%20Slides.vba",
+      "downloadUrl": "",
       "sha256": "7260607b5f232fd7f7fd68d3b3f1bd3dced6cae4d2c6968d08048d74e0d9937e",
       "size": 3725
     },
@@ -2945,7 +2947,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Delete Off-Slide Shapes.vba",
       "remotePath": "en-US/12_Slides_and_Export/Delete Off-Slide Shapes.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Delete%20Off-Slide%20Shapes.vba",
+      "downloadUrl": "",
       "sha256": "71f56e625fbbed0c6ee54e216b55e2707dee85eccdc55e4e2b2d66f0d4038a8a",
       "size": 4939
     },
@@ -2961,7 +2963,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Delete Selected Area.vba",
       "remotePath": "en-US/12_Slides_and_Export/Delete Selected Area.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Delete%20Selected%20Area.vba",
+      "downloadUrl": "",
       "sha256": "93ff913cbfb0882b53d40167efaf32e780f716c88512b4b970de5f5b7e8f2cb5",
       "size": 3683
     },
@@ -2977,7 +2979,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Delete Shapes at Same Position.vba",
       "remotePath": "en-US/12_Slides_and_Export/Delete Shapes at Same Position.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Delete%20Shapes%20at%20Same%20Position.vba",
+      "downloadUrl": "",
       "sha256": "6d4a5299f7801fc4f9c5e1c4e2e2640147b8739f07303437cfb1a40f4d74cea5",
       "size": 3012
     },
@@ -2993,7 +2995,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Delete Unused Layouts.vba",
       "remotePath": "en-US/12_Slides_and_Export/Delete Unused Layouts.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Delete%20Unused%20Layouts.vba",
+      "downloadUrl": "",
       "sha256": "631986b77acc6a9a307ef32ecec704e5e3b656f8dbc7515fcc216ee96f87a874",
       "size": 2567
     },
@@ -3009,7 +3011,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Export Selected Slides to Video.vba",
       "remotePath": "en-US/12_Slides_and_Export/Export Selected Slides to Video.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Export%20Selected%20Slides%20to%20Video.vba",
+      "downloadUrl": "",
       "sha256": "ecb205598d53bc52449b7ef23b016029d574539149da24a39e3e71d432523da2",
       "size": 4193
     },
@@ -3025,7 +3027,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Incremental Save.vba",
       "remotePath": "en-US/12_Slides_and_Export/Incremental Save.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Incremental%20Save.vba",
+      "downloadUrl": "",
       "sha256": "a8559b169d630670a0f8286ad7f295e323b4750af7fcc8414ab4548488eb252f",
       "size": 7939
     },
@@ -3041,7 +3043,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Merge Presentations.vba",
       "remotePath": "en-US/12_Slides_and_Export/Merge Presentations.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Merge%20Presentations.vba",
+      "downloadUrl": "",
       "sha256": "b3902e8e73f8c761956fb13cf8cee49554fc6b122a2a2db7ffebc4007be6c00f",
       "size": 10601
     },
@@ -3057,7 +3059,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Paste to Selected Slides.vba",
       "remotePath": "en-US/12_Slides_and_Export/Paste to Selected Slides.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Paste%20to%20Selected%20Slides.vba",
+      "downloadUrl": "",
       "sha256": "8d4ce3b929a8f1b349a1f73116117a234497cddc6baec4c140df05c44c00f9fb",
       "size": 3681
     },
@@ -3073,7 +3075,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Split PPT by Sections.vba",
       "remotePath": "en-US/12_Slides_and_Export/Split PPT by Sections.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Split%20PPT%20by%20Sections.vba",
+      "downloadUrl": "",
       "sha256": "8eb7bf54a1ccd0d409d13fcfe8a787eb6ee69bb87d4e01dd8cc64ea7bdf624dc",
       "size": 19550
     },
@@ -3089,7 +3091,7 @@
       "version": "1.0.0",
       "relativePath": "12_Slides_and_Export/Stamp Visible Layer.vba",
       "remotePath": "en-US/12_Slides_and_Export/Stamp Visible Layer.vba",
-      "downloadUrl": "https://dl.shibappt.com/vba/en-US/scripts/12_Slides_and_Export/Stamp%20Visible%20Layer.vba",
+      "downloadUrl": "",
       "sha256": "afdf4fa6265bee1511b3d9f5494eafe52cd961ce5190c790931cd65c3133a2bb",
       "size": 4150
     }
